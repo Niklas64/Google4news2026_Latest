@@ -1,0 +1,664 @@
+﻿@{
+    ViewData["Title"] = "Canada";
+}
+
+<script src="~/js/AngularWorldNews/canadaNews.js" type="text/javascript"></script>
+<script src="~/js/jquery.editWorld.imagemapster.js" type="text/javascript"></script>
+<script src="~/js/JavaScriptImageMapster.js" type="text/javascript"></script>
+
+<!-- Google Tag Manager -->
+<script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-56R3HPGS');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FDV46RZ94D"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-FDV46RZ94D');
+</script>
+
+<!-- First carousel for ads and more -->
+<div class="container-fluid container-carousel containerMarginTop">
+    <div id="myCarousel" class="carousel slide carousel-fade" data-ride="carousel">
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#myCarousel" data-slide-to="1"></li>
+            <li data-target="#myCarousel" data-slide-to="2"></li>
+            <li data-target="#myCarousel" data-slide-to="3"></li>
+            <li data-target="#myCarousel" data-slide-to="4"></li>
+            <li data-target="#myCarousel" data-slide-to="5"></li>
+        </ol>
+
+<!--------------------- Carousel for ads ------------------>
+    <div class="carousel-inner" role="listbox">
+        <div class="item active">
+            <img src="../images/background/2FaceRomainLaurent.jpg" alt="">
+            <div class="carousel-caption">
+                <div class="animated flip">
+                    <a href="https://www.saatchiart.com/en-se/art/Digital-Girl-With-The-Golden-Pearl-Frame-included-Edition-of-2/908925/10037963/view" target="_blank">
+                        <img class="adPainting" src="../images/Paintings/Saatchiart/GirlWithTheGoldenPearl.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="../images/background/TheWall.jpg" alt="">
+            <div class="carousel-caption">
+                <div class="animated zoomInDown">
+                    <a href="https://www.saatchiart.com/art/Painting-TRAJECTORY/308283/1995445/view" target="_blank">
+                        <img class="adPainting" src="../images/Paintings/Saatchiart/TRAJECTORY.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="../images/background/Android.jpg" alt="">
+            <div class="carousel-caption">
+                <div class="animated zoomInRight">
+                    <a href="https://www.saatchiart.com/art/Photography-Faith-Coloured-Limited-Edition-of-2-1AP/908925/8404868/view" target="_blank">
+                        <img class="adPainting" src="../images/Paintings/Saatchiart/FaithColoured.png" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="../images/background/Shanghai.jpg" alt="">
+            <div class="carousel-caption">
+                <div class="animated rotateIn">
+                    <a href="https://www.saatchiart.com/art/Painting-Waiting-No-1216/416833/10258171/view" target="_blank">
+                        <img class="adPainting" src="~/images/Paintings/Saatchiart/WaitingNo1216.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="../images/background/Photo.jpg" alt="">
+            <div class="carousel-caption">
+                <div class="animated zoomInRight">
+                    <a href="https://www.saatchiart.com/en-se/art/Drawing-AMBIGUOUS/303750/1935271/view" target="_blank">
+                        <img class="adPainting" src="~/images/Paintings/Saatchiart/AMBIGUOUS.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="item">
+            <img src="../images/background/Bensinmack.jpg" alt="">
+            <div class="carousel-caption">
+                <div class="animated flip">
+                        <a href="https://www.saatchiart.com/en-se/art/Painting-Tempest-III/30531/4123754/view" target="_blank">
+                        <img class="adPainting" src="../images/Paintings/Saatchiart/TempestIII.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!------------- End Carousel ------------------->
+<!------------- Left and right controls -------->
+        <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+</div>
+
+<!-- Carousel for news papers -->
+<div class="container-fluid backgroundMaps containerMarginTopNews">
+    <div class="row ipadBottom">
+        <div class="col-sm-3 col-md-3 col-lg-3">
+            <h3 class="mobileHeader">Find State and news</h3>
+            <input type="text" id="myInput" onkeyup="myFunctionSearch()" placeholder="Search state..." title="Type in a name" />
+            <div class="searchState">
+                <ul id="myUL">
+                    <li><a id="Alberta" class="selectCanada">Alberta</a></li>
+                    <li><a id="British Columbia" class="selectCanada">British Columbia</a></li>
+                    <li><a id="Manitoba" class="selectCanada">Manitoba</a></li>
+                    <li><a id="New Brunswick" class="selectCanada">New Brunswick</a></li>
+                    <li><a id="Newfoundland" class="selectCanada">Newfoundland</a></li>
+                    <li><a id="Nova Scotia" class="selectCanada">Nova Scotia</a></li>
+                    <li><a id="Nunavut" class="selectCanada">Nunavut</a></li>
+                    <li><a id="Northwest" class="selectCanada">Northwest</a></li>
+                    <li><a id="Ontario" class="selectCanada">Ontario</a></li>
+                    <li><a id="Québec" class="selectCanada">Quebec</a></li>
+                    <li><a id="Saskatchewan" class="selectCanada">Saskatchewan</a></li>
+                    <li><a id="Yukon" class="selectCanada">Yukon</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-sm-7 col-md-7 col-lg-7">
+            <img id="world" src="../images/Canada-a.png" usemap="#world" style="width:100%;">
+            <map id="usa_image_map" name="world">
+                <area data-popupmenu="yukon" coords="126,95, 51,169, 51,173, 55,176, 64,182, 83,199, 95,208, 113,221, 120,226, 134,231, 135,223, 129,220, 127,218, 126,213, 125,207, 125,197, 125,186, 126,182, 125,177, 125,169, 128,160, 129,151, 130,147, 125,141, 127,135, 131,129, 134,123, 136,120, 138,115, 139,112, 136,110, 133,107, 134,100, 134,96, 133,94, 128,94" shape="poly" alt="#" full="Yukon" state="Yukon" href="#">
+                <area data-popupmenu="britishc" coords="154,241, 137,233, 127,228, 109,218, 95,208, 84,199, 69,185, 58,176, 56,179, 55,188, 53,193, 57,195, 62,195, 68,195, 67,200, 67,208, 65,224, 64,234, 66,238, 69,244, 64,250, 58,257, 57,260, 56,269, 56,274, 54,280, 57,290, 53,295, 51,302, 48,309, 49,317, 51,323, 54,329, 59,337, 65,343, 68,340, 68,331, 64,328, 67,327, 74,338, 147,358, 147,347, 146,342, 144,336, 141,326, 136,318, 133,311, 131,306, 130,303, 130,299, 134,290, 136,282, 140,273, 144,261, 151,243" shape="poly" alt="#" full="British Columbia" state="British Columbia" href="#">
+                <area data-popupmenu="alberta" coords="199,257, 153,240, 129,302, 132,309, 134,314, 136,318, 145,337, 147,345, 146,356, 175,363, 198,260" shape="poly" alt="#" full="Alberta" state="Alberta" href="#">
+                <area data-popupmenu="northwest" coords="229,141, 244,77, 244,69, 241,63, 238,61, 233,63, 229,66, 223,68, 205,82, 203,89, 197,93, 185,103, 145,111, 139,114, 135,122, 131,129, 127,136, 126,142, 129,150, 127,163, 125,172, 125,185, 124,198, 125,204, 125,210, 127,219, 133,222, 135,225, 133,231, 151,239, 171,247, 187,252, 216,260, 239,264, 244,221, 214,210, 210,200, 201,200, 182,166, 181,160, 191,134, 204,135, 228,141" shape="poly" alt="#" full="Northwest" state="Northwest" href="#">
+                <area data-popupmenu="saskatchewan" coords="240,264, 199,256, 175,364, 232,377, 240,267" shape="poly" alt="#" full="Saskatchewan" state="Saskatchewan" href="#">
+                <!-- <area data-popupmenu="saskatchewan" coords="128,389,252,413" shape="rect" alt="#" full="Saskatchewan" state="Saskatchewan" href="#">  ---->
+                <area data-popupmenu="manitoba" coords="309,292, 307,290, 306,290, 303,291, 298,293, 297,293, 295,293, 295,290, 294,287, 293,285, 293,281, 292,277, 292,274, 291,274, 289,273, 284,273, 282,271, 283,267, 282,264, 268,265, 258,266, 247,265, 240,263, 237,294, 235,322, 234,342, 232,370, 232,377, 253,382, 267,386, 271,384, 272,374, 272,342, 273,339, 308,295" shape="poly" alt="#" full="Manitoba" state="Manitoba" href="#">
+                <area data-popupmenu="nunavut" coords="240,264, 240,263, 245,221, 215,211, 209,200, 200,200, 181,166, 180,162, 187,146, 190,134, 204,135, 229,141, 244,76, 275,53, 312,26, 328,16, 348,15, 355,19, 341,87, 342,105, 343,109, 352,109, 362,119, 379,126, 400,138, 406,149, 422,154, 436,160, 438,168, 438,186, 439,207, 439,221, 435,225, 421,224, 410,222, 396,214, 390,211, 382,213, 378,223, 367,227, 367,238, 361,245, 346,240, 337,230, 336,225, 332,223, 328,221, 318,223, 318,220, 325,216, 326,203, 328,198, 322,211, 318,216, 314,217, 311,218, 309,222, 307,224, 306,229, 303,231, 297,230, 295,237, 289,245, 286,248, 284,257, 282,264, 271,264, 255,264, 243,264" shape="poly" alt="#" full="Nunavut" state="Nunavut" href="#">
+                <area data-popupmenu="ontario" coords="309,295, 272,341, 272,378, 268,386, 274,389, 281,391, 287,392, 296,399, 302,399, 311,400, 316,397, 318,395, 324,389, 330,390, 337,391, 340,397, 347,400, 349,406, 351,411, 355,416, 365,418, 373,419, 383,420, 388,424, 390,429, 388,431, 383,429, 380,427, 378,430, 376,435, 376,444, 372,451, 370,459, 367,463, 370,466, 376,465, 381,459, 390,456, 395,454, 402,452, 404,449, 399,447, 398,444, 407,439, 414,437, 418,435, 425,432, 430,423, 437,421, 436,415, 436,412, 433,411, 428,416, 424,416, 419,415, 416,414, 411,413, 407,412, 403,410, 402,409, 400,402, 388,350, 387,348, 384,351, 381,354, 379,354, 376,349, 372,347, 369,344, 371,343, 375,342, 373,335, 371,334, 367,333, 365,335, 363,325, 361,321, 360,314, 359,312, 348,312, 342,312, 340,311, 338,309, 333,306, 330,305, 327,306, 324,302, 322,298, 321,297, 317,296, 312,295" shape="poly" alt="#" full="Ontario" state="Ontario" href="#">
+                <area data-popupmenu="quebec" coords="389,349, 389,344, 386,341, 386,336, 383,333, 385,329, 380,324, 376,321, 375,319, 383,312, 387,307, 391,299, 391,294, 388,286, 385,279, 376,273, 373,270, 373,268, 376,265, 380,259, 376,251, 373,248, 375,243, 372,236, 371,232, 372,229, 375,226, 381,226, 389,227, 395,225, 402,226, 410,233, 422,235, 424,239, 428,250, 430,255, 435,255, 438,259, 444,257, 447,251, 447,248, 446,239, 448,237, 457,251, 464,262, 467,270, 472,277, 478,282, 479,287, 484,296, 487,302, 486,305, 478,306, 475,307, 474,306, 472,312, 474,319, 479,322, 480,326, 487,328, 493,329, 496,331, 495,324, 500,323, 522,308, 528,306, 532,313, 529,316, 524,328, 522,333, 516,336, 503,339, 494,343, 481,348, 477,353, 476,360, 473,362, 469,364, 465,372, 470,373, 475,367, 479,362, 486,357, 492,355, 498,356, 501,362, 499,367, 496,370, 493,371, 490,373, 483,378, 479,379, 477,386, 473,387, 467,387, 464,412, 460,414, 457,418, 436,422, 436,416, 435,414, 433,413, 430,414, 426,416, 422,418, 418,416, 413,415, 405,412, 403,411, 401,409, 400,407, 388,352" shape="poly" alt="#" full="Québec" state="Québec" href="#">
+                <area data-popupmenu="newfoundland" coords="537,350, 537,315, 537,310, 533,310, 527,306, 501,322, 496,322, 496,328, 493,330, 488,328, 484,327, 484,323, 480,324, 479,322, 475,318, 473,313, 474,305, 483,304, 487,301, 486,298, 480,292, 479,288, 477,279, 474,276, 471,274, 472,271, 467,269, 463,260, 456,247, 447,237, 446,233, 451,232, 455,237, 461,244, 468,250, 476,255, 479,259, 482,261, 482,269, 490,273, 495,273, 500,277, 508,277, 515,276, 517,280, 522,284, 529,283, 533,287, 535,291, 540,298, 539,303, 544,305, 545,313, 545,321, 548,323, 551,323, 554,325, 559,323, 563,320, 567,320, 569,324, 568,330, 573,334, 578,336, 582,342, 580,348, 576,349, 573,347, 571,350, 570,356, 566,356, 562,356, 564,350, 560,350, 555,352, 549,354, 543,358, 539,360, 534,358, 532,355, 536,351" shape="poly" alt="#" full="Newfoundland" state="Newfoundland" href="#">
+                <!-- <area data-popupmenu="newfoundland" coords="470,226,612,250" shape="rect" alt="#" full="Newfoundland" state="Newfoundland" href="#">  --->
+                <area data-popupmenu="brunswick" coords="507,397, 507,392, 513,389, 509,387, 504,384, 501,379, 500,375, 502,370, 499,369, 494,372, 492,370, 487,372, 483,378, 478,378, 477,384, 481,388, 483,397, 488,406, 494,405, 501,401, 505,397" shape="poly" alt="#" full="New Brunswick" state="New Brunswick" href="#">
+                <!---<area data-popupmenu="brunswick" coords="440,427,579,451" shape="rect" alt="#" full="New Brunswick" state="New Brunswick" href="#">  -->
+                <area data-popupmenu="novascotia" coords="530,370, 529,379, 530,385, 524,388, 513,389, 507,393, 507,400, 502,407, 500,417, 509,422, 515,417, 518,408, 523,404, 526,399, 532,395, 535,392, 536,387, 539,384, 543,378, 543,375, 540,375, 536,375, 536,370, 532,368" shape="poly" alt="#" full="Nova Scotia" state="Nova Scotia" href="#">
+                <!---<area data-popupmenu="novascotia" coords="537,385,594,424" shape="rect" alt="#" full="Nova Scotia" state="Nova Scotia" href="#"> -->
+                <area data-popupmenu="topnewspapers" coords="380,62,572,96" shape="rect" alt="#" full="Top Newspapers" state="Top Newspapers" href="#">
+            </map>
+            <div ng-controller="canadaController">
+                <ul id="topnewspapers" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#" <span style="font-size:11px;">Top Newspaper</span><img class="rightarrowclass" style="border:0;" src="../Flags/Canada/canada-flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in canadatopnews">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="novascotia" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Nova Scotia<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Nova_Scotia_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in novascotia">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="brunswick" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#" ><span style="font-size:11px;">New Brunswick</span><img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Brunswick-flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in brunswick">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="newfoundland" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#"><span style="font-size:11px;">Newfoundland Labrador</span><img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Newfoundland-flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in newfoundland">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="quebec" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Québec<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Quebec_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in quebec">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ontario" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Ontario<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Ontario_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in ontario">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nunavut" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Nunavut<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Nunavut_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in nunavut">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="manitoba" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Manitoba<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Manitoba_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in manitoba">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+
+                <ul id="saskatchewan" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#"><span style="font-size:11px">Saskatchewan</span><img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Saskatchewan-flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in saskatchewan">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+
+                <ul id="northwest" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Northwest Territories<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/North_West_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in northwest">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="alberta" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Alberta<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Alberta_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in alberta">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="britishc" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">British Columbia<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/British-columbia-flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in britishc">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="yukon" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Yukon<img class="rightarrowclass" style="border:0;" src="../Flags/Canada/Yukon_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in yukon">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-sm-2 col-md-2 col-lg-2">
+            <a target="_blank" href="http://www.cnn.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/cnn.png" title="CNN World" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.foxnews.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Fox.png" title="Fox News" width="53" height="53" /></a>
+            <a target="_blank" href="http://abcnews.go.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/abc.png" title="ABC News" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.cbsnews.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/cbs.png" title="CBS News" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.bbc.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/bbc.png" title="BBC World" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.dw.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/DW.PNG" title="DW World" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.nbcnews.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/nbc.png" title="NBC News" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.aljazeera.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/aljaz.png" title="Al Jazeera" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.france24.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Fr24.png" title="MSN News" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.aljazeera.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Reut.png" title="Reuters" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.cbc.ca/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/cbc.png" title="CBC News" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.ctvnews.ca/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/ctv.png" title="CTV News" width="53" height="53" /></a>
+            <a target="_blank" href="http://news.sky.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Sky.png" title="Sky News" width="53" height="53" /></a>
+            <a target="_blank" href="http://espn.go.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/espn.png" title="ESPN" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.msn.com/en-us/news/world" class="highlightit"><img class="mobilApp" src="../pic/newsapps/msn.png" title="MSN News" width="53" height="53" /></a>
+        </div>
+    </div>
+</div>
+
+<!------------------ Marketing messaging Shopping Food Travel Jobs  -------------------->
+<!------------------ Shopping Hover Effect Style --------------->
+<h1 class="text-center">Time for shopping</h1>
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/elegant-womens-v-neck-laser-engraved-lace-applique-a-line-dress-solid-color-polyester-100-90g-m2-with-contrast-lace-for-adult-g-601100116720358.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F2df3b7d6-e1d9-420c-865e-0cc262f18aac.jpg&spec_id=2001&spec_gallery_id=63842&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTU2ODI&_oak_gallery_order=1148063952%2C121052193%2C323937094%2C1879348183%2C743951798&_oak_name_id=1365702453367175975&_oak_mp_inf=EOb1ubeo1ogBGi5jYXRlZ29yeV9saXN0XzkxZGJjYjEyNjAzMTRkYTliZDZjNjI5OTQ1MjllZjc2IPLotKPtMg%3D%3D&spec_ids=2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z8utc82du9&refer_page_name=category&refer_page_id=10012_1747320646174_opfsxcbffy" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress.webp"></a>
+            <!---  <div class="pictureBox-content">
+            </div> --->
+            <a href="https://www.temu.com/se/kvinnors-avslappnad-v-ringad-t-shirt-med-korsbaksn%C3%A4t-kort%C3%A4rmad-enf%C3%A4rgad-svart-stilren-och-m%C3%A5ngsidig-f%C3%B6r-avslappnad-kl%C3%A4dsel-sommar%C3%B6nskap--andningsbar-tyg-g-601100382895315.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fd5474e44-7a0c-4da5-9281-6125a867ddb0.jpg&spec_id=2001&spec_gallery_id=88465&refer_page_sn=10005&refer_source=0&freesia_scene=1&_oak_freesia_scene=1&_oak_rec_ext_1=ODA4OQ&_oak_gallery_order=126744022%2C1429172899%2C1263259251%2C2066207153%2C466126725&_oak_name_id=3261237549962688581&_oak_mp_inf=ENP5r7ap1ogBGiA2ZTVlNDI0NDlmZDY0MjU4YjJlZjRiZjgwMDg0YzNiOSDn0fWm7TI%3D&spec_ids=2001%2C3002&refer_page_el_sn=200024&_x_sessn_id=ocaqd38ye6&refer_page_name=home&refer_page_id=10005_1747327998195_tdgadg6iug" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shirt.webp" alt=""></a>
+            <!--- <div class="pictureBox-content">
+            </div>  --->
+            <a href="https://www.temu.com/se/ruched-bodycon-tank-dress-elegant-sleeveless-dress-for-party-banquet-womens-clothing-g-601099534956272.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2FFancyalgo%2FVirtualModelMatting%2Fae99ced4a4b5e337f1e7e09f04817bcb.jpg&spec_id=3002&spec_gallery_id=1591&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTY2MTA&_oak_gallery_order=996226891%2C1258221836%2C1568299167%2C4613007%2C1850334789&_oak_name_id=4498539002453283271&_oak_mp_inf=EPDthaKm1ogBGi5jYXRlZ29yeV9saXN0X2FkYmEwOTMzNzZmYzQyYzM5MWM0NWEwZDFjYjg1M2YxIPCgm6ntMg%3D%3D&spec_ids=3002%2C16086%2C16056%2C2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z8utc82du9&refer_page_name=category&refer_page_id=10012_1747332811142_4qtpfpvwpx" target="_blank"> <img src="~/images/Shopping/Temu/Temu_w_dress2.webp" alt=""></a>
+            <!--- <div class="pictureBox-content">
+            </div>  --->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/damernas-lediga-tunicakl%C3%A4nning-med-hj%C3%A4rtem%C3%B6nster-tr%C3%B6jtyg-polyester-70-rayon-25-elastan-5-bes%C3%A4ttning-hals-%C3%A4rmh%C3%A5l-med--detalj-f%C3%B6r-v%C3%A5r--h%C3%B6st-g-601099822620494.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F0c467730-d0a0-4b62-9634-02b2ceff8af2.jpg&spec_id=16080&spec_gallery_id=22813&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTE2MzU&_oak_gallery_order=1187776081%2C1469395678%2C760818936%2C983705521%2C1331597549&_oak_name_id=4264995051957073129&_oak_mp_inf=EM6%2Bm6un1ogBGi5jYXRlZ29yeV9saXN0X2RiMzBhOTY4MGRkYzRhODlhZjI5Y2NhY2ZiZmQyNDlmILLu68LuMg%3D%3D&spec_ids=16080%2C16087&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747654999466_ru1qj4r3qw" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress4.webp"></a>
+            <!---<div class="pictureBox-content">
+            </div>--->
+            <a href="https://www.temu.com/se/reversibla-elastiska-shorts-i-kvinnors-snygga-v%C3%A5rkollektion-g-601099983042645.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F23f404b8-a4e9-4082-8935-255e75cfc103.jpg&spec_id=26713&spec_gallery_id=67868&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTcyNDY&_oak_gallery_order=105594677%2C1977313715%2C807702826%2C62876424%2C1235686200&_oak_name_id=1880329537682106632&_oak_mp_inf=ENXw2ven1ogBGi5jYXRlZ29yeV9saXN0XzEyZTYxZWFmOTk2MjQyZTBhMTc4ZGIxODdmODUzNDcwIPbo%2FcHuMg%3D%3D&spec_ids=26713&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653195863_xj638bce4c" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shorts.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/stilfull-beigef%C3%A4rgad-damblazer-l%C3%A5ng%C3%A4rmad-knappframkant-x---maskintv%C3%A4ttbar-enf%C3%A4rgad--f%C3%B6r-kontors--vardagsoutfits-p%C3%A5-v%C3%A5r--h%C3%B6st-g-601100216440256.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F4b45201b-2d3d-4532-b218-ecfff2a459cf.jpg&spec_id=16078&spec_gallery_id=70526&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MjAyMjk&_oak_gallery_order=1614254688%2C692793614%2C259251184%2C2011417061%2C131754841&_oak_name_id=5164137192737240615&_oak_mp_inf=EMCrgOeo1ogBGi5jYXRlZ29yeV9saXN0XzNjMGFhNGM0OWM4MTQxMDdhMjc2YTYyZjdhNDk2OGVmIOWkjsLuMg%3D%3D&spec_ids=16078%2C3002%2C15066%2C16080&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653465729_viy64i8yit" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_jacket.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/-triangel-2--set-bikini-metalldekor--v-halsband-rygg-ryggl%C3%B6s-h%C3%B6gskurna-baddr%C3%A4kter-damkl%C3%A4der-och-badkl%C3%A4der-g-601099532863835.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2FFancyalgo%2FVirtualModelMatting%2F9f1fde25f347919d5d429cedbd6b1457.jpg&spec_id=15060&spec_gallery_id=2248&refer_page_sn=10009&refer_source=0&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=ODUxNA&_oak_gallery_order=693105315%2C79794771%2C1380832180%2C544570724%2C230515264&_oak_name_id=503124826170554970&_oak_mp_inf=ENuShqGm1ogBGiAyODcxMDMzOGM4YzE0ODc2YjhlYjE0YzA1NmFhZDFmMyDa0a7G7jI%3D&spec_ids=15060&search_key=bikini%20set%20kvinna&refer_page_el_sn=200049&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=search_result&refer_page_id=10009_1747661828648_9bt72dfdoo" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_bikini2.webp"></a>
+            <!---  <div class="pictureBox-content">
+                    </div> --->
+            <a href="https://www.temu.com/se/herrskjorta-med-byxor--f%C3%B6r-br%C3%B6llop-sammankomster-och-fester-g-601099924048185.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F356332cd-d5cc-4072-bdd3-c473d7c7e01f.jpg&spec_id=15060&spec_gallery_id=76966&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=NDc0MTU&_oak_gallery_order=360411479%2C571998987%2C1243311458%2C2131939095%2C1235272660&_oak_name_id=3843558679441430053&_oak_mp_inf=ELmSytun1ogBGi5jYXRlZ29yeV9saXN0XzYyN2NlMzk4YjczZDQwOTQ4ODU0ZmFjMTU5NDFlY2U4INeCzsbuMg%3D%3D&spec_ids=15060%2C3002%2C16080&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747662898688_m3w28roym6" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_kostym.webp"></a>
+            <!---  <div class="pictureBox-content">
+                   </div> --->
+            <a href="https://www.temu.com/se/viskos--f%C3%B6r-v%C3%A5r--casual-kl%C3%A4dsel-elegant-svart-stickad-kofta-f%C3%B6r-kvinnor-chic-kort%C3%A4rmad---med-%C3%B6gladetaljer-andningsbar-viskos--f%C3%B6r-v%C3%A5r--casual-kl%C3%A4dsel-g-601099880932615.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F5bff6cfd-71c6-4507-85e2-c2774d30b109.jpg&spec_id=15067&spec_gallery_id=32486&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTg1NDM&_oak_gallery_order=1550947521%2C1954453512%2C984522319%2C883956442%2C2035052739&_oak_name_id=6808013612339637302&_oak_mp_inf=EIfKgsen1ogBGi5jYXRlZ29yeV9saXN0X2M1NGQ4NzI1NmJhOTQ2YjFhNTg2YmQ0ZGI3YzRjNGM4IIPan8LuMg%3D%3D&spec_ids=15067%2C16100%2C16102%2C16080%2C16068%2C2001%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653751120_7vnk917d1a" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_cardigan.webp"></a>
+            <!---  <div class="pictureBox-content">
+                   </div> --->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/mens-casual-business--light-blue-solid-color-regular-fit-with-notch-lapel-single-button-closure-side-pockets-for-office--dates--singlebutton--classic-suit-style-g-601099971089366.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fd94431e8-b3a0-4331-840d-d3e96c642920.jpg&spec_id=16092&spec_gallery_id=94967&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NDQyOTI&_oak_gallery_order=1100578514%2C414621082%2C757024882%2C1641224695%2C1153765517&_oak_mp_inf=ENangfKn1ogBGhZnb29kc19mbTZ6YmVfcmVjb21tZW5kIM%2F164PyMg%3D%3D&spec_ids=16092%2C16057%2C3002&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=goods&refer_page_id=10032_1748596619582_9azf6qkzrn" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_blazer2.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/elegant-womens-solid-color-boat-neck-long-sleeve-knit-sweater-chic-acrylic-pullover-for-spring-summer-fall-g-601100144599570.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F74d01e27-f7e8-487d-8d2a-77bf595f5d4c.jpg&spec_id=3002&spec_gallery_id=107295&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTI3NzE&_oak_gallery_order=1173144720%2C1231871330%2C1077767415%2C20388592%2C871840284&_oak_mp_inf=EJLE38So1ogBGi5jYXRlZ29yeV9saXN0X2M1NGQ4NzI1NmJhOTQ2YjFhNTg2YmQ0ZGI3YzRjNGM4ILb3v8LuMg%3D%3D&spec_ids=3002%2C16080%2C2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653751120_7vnk917d1a" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_sweater.webp"></a>
+            <!---  <div class="pictureBox-content">
+                    </div> --->
+            <a href="https://www.temu.com/se/t-shirt-med-tv%C3%A5tonat-fladdermusarm-f%C3%B6r-kvinnor-svart-och-beige-v-ringning-med-knappdetalj--%C3%A4rm-avslappnad-sommertop-avslappnad-sommertop-v-ringning-casualwear-polyestertyg-g-601100093047606.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F4f7c90b4-cd4c-4aff-8b01-6151f7610fed.jpg&spec_id=21867570&spec_gallery_id=59064&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NzY2Ng&_oak_gallery_order=1851133137%2C1351416481%2C647922415%2C598484213%2C2096914353&_oak_name_id=8138667280404701893&_oak_mp_inf=ELaGlayo1ogBGhZnb29kc195Y3Jxc3FfcmVjb21tZW5kIIrymYPyMg%3D%3D&spec_ids=21867570&refer_page_el_sn=200444&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748595041649_s6tnxta279" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shirt2.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style --------------->
+<!------------------ Shopping Hover Effect Style  --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/1st-women-s-sexiga-halter-hals-bikini-set-fast-f%C3%A4rg-h%C3%B6g-stretch-polyester-v%C3%A4v-sn%C3%B6rning-detalj-mode-badkl%C3%A4der-g-601099758389938.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fd5bea739-265c-4aa2-b807-280c1fd93fdf.jpg&spec_id=2001&spec_gallery_id=21017&refer_page_sn=10009&refer_source=0&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=OTQ1OA&_oak_gallery_order=1740996109%2C488143214%2C1261115036%2C534953673%2C897321472&_oak_name_id=2172722170638248037&_oak_mp_inf=ELKVy4yn1ogBGiAyODcxMDMzOGM4YzE0ODc2YjhlYjE0YzA1NmFhZDFmMyDaxZnG7jI%3D&spec_ids=2001&search_key=bikini%20set%20kvinna&refer_page_el_sn=200049&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=search_result&refer_page_id=10009_1747661828648_9bt72dfdoo" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_bikini3.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/womens--wide-leg-pants-with-elastic-waist--casual-trousers-machine-washable-breathable-for-casual-attire-g-601100299785172.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fca38fe2f-0398-4c0c-8dec-a46aeade5c81.jpg&spec_id=3002&spec_gallery_id=70637&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTMzMTc&_oak_gallery_order=536968273%2C467652012%2C1357222149&_oak_name_id=9046491922147731275&_oak_mp_inf=ENSn346p1ogBGi5jYXRlZ29yeV9saXN0XzUzYTQ5NDdkMGFhYjQ3YzNhNTZjNWQ1Y2E2YjFlNzBlIMS%2F4MLuMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747654773165_f8bilhbyhd" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_trouser.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/artikelnummer-1853--sp%C3%A4nne-363-version--dragstil-med--inre-d%C3%B6rrplack-f%C3%A4rgmatchande-l%C3%A5ng%C3%A4rmad-skjorta-g-601099711757804.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Ff3c3b0d7-b189-4ba6-a986-dae9a01c469a.jpg&spec_id=3002&spec_gallery_id=13918&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTE0MTQ&_oak_gallery_order=1968243711%2C493541699%2C494241785%2C1125811690%2C1091286435&_oak_name_id=4197032947831932797&_oak_mp_inf=EOz7rPam1ogBGi5jYXRlZ29yeV9saXN0XzYyYWVlNGVkOTA5OTQ1MGJiMWYxZWZkYjAyNGQwZmIxILSTicfuMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747663867633_0aoqxdjzgl" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_skirt.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/damernas-avslappnad-f%C3%A4rgblock-v-hals-tr%C3%B6ja-halv%C3%A4rmsstickad--med-urgr%C3%B6pta-detaljer-ljusgr%C3%A5-och-kr%C3%A4mrandiga-r%C3%A4nder-alla-s%C3%A4song-mode-avslappnad-passform-f%C3%B6r-v%C3%A5r--avslappnad-kl%C3%A4dsel-f%C3%A4rgblock-design-%C3%B6mt%C3%A5liga--g-601100137944506.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2Fd80eb6479bdb484f83cad1705ebf9da4-goods.jpeg&spec_id=5654727&spec_gallery_id=67649&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTA0NTQ&_oak_gallery_order=1352185162%2C1339325631%2C215104201%2C1008891702%2C1548438823&_oak_mp_inf=ELqrycGo1ogBGi5jYXRlZ29yeV9saXN0X2M1NGQ4NzI1NmJhOTQ2YjFhNTg2YmQ0ZGI3YzRjNGM4ILb3v8LuMg%3D%3D&spec_ids=5654727&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653751120_7vnk917d1a" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_sweater2.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/blommigt-tryck--axelband-kl%C3%A4nning-%C3%A4rml%C3%B6s-kl%C3%A4nning-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099545222834.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F35a4f3e1-b01d-4c64-98b6-2545deeef1fa.jpg&spec_id=45202276&spec_gallery_id=1844&refer_page_sn=10013&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=ODkwOQ&_oak_gallery_order=228824387%2C1122344659%2C376806229%2C1681707185%2C700957984&_oak_name_id=6459291977048522929&_oak_mp_inf=ELK9%2BKam1ogBGi5jYXRlZ29yeV9saXN0XzAxNDYxNjM0OTEyMzQxNzNiMmRkZjIwNTUyZTc3MTZjIKig1oXyMg%3D%3D&spec_ids=45202276%2C45199450&refer_page_el_sn=200064&refer_page_name=login&refer_page_id=10013_1748600596879_dgff1dqrku&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress7.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/enf%C3%A4rgad-svart-trekant-baddr%C3%A4kt-med-halterneck-och-knytband-bak-2-delad-bikini-baddr%C3%A4kter-och-kl%C3%A4der-f%C3%B6r-kvinnor-g-601099589026970.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F475188e8-70f9-43fd-b6bd-7ac30f250d82.jpg&spec_id=2001&spec_gallery_id=6478&refer_page_sn=10009&refer_source=0&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=ODAyNQ&_oak_gallery_order=1037898757%2C1950849938%2C1979867120%2C1754452441%2C1167564651&_oak_mp_inf=EJqJ6rum1ogBGiA4ZTY4NDcyMGI4MWI0NDIxYjZiMjdkNDMwMDg5OWNiYiDPrIDD7jI%3D&spec_ids=2001%2C3002%2C15075&search_key=bikini%20set%20kvinna&refer_page_el_sn=200049&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=search_result&refer_page_id=10009_1747655334401_oj7nhgjy3l" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_bikini.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/elegant-svart-midi-kjol-med-asymmetrisk-halsringning--fit-enf%C3%A4rgad-v-hals-och-l%C3%A5nga-%C3%A4rmar-f%C3%B6r-kvinnor--f%C3%B6r-arbete--avslappnad-kl%C3%A4dsel-stilfull-kontorskl%C3%A4dsel-v-halskl%C3%A4der-polyestertyg-g-601100297923265.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F91a2778a-d9b1-4394-a561-160c42b831e7.jpg&spec_id=3002&spec_gallery_id=92341&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTUyMDI&_oak_gallery_order=303961063%2C500508641%2C1441292261%2C1907616617%2C1181326096&_oak_mp_inf=EMHV7Y2p1ogBGi5jYXRlZ29yeV9saXN0X2RiMzBhOTY4MGRkYzRhODlhZjI5Y2NhY2ZiZmQyNDlmIK%2Fu68LuMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747654999466_ru1qj4r3qw" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress3.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/stilfull-herrblazer-i-kunglig-bl%C3%A5-polyester-med-slagkrage-sidofickor--f%C3%B6r-avslappnade-utflykter-br%C3%B6llop-och-aff%C3%A4rsevenemang-g-601099946840908.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F7005677b-59b7-453c-8e87-337efb4be1f0.jpg&spec_id=15061&spec_gallery_id=53537&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=Mzc5Njg&_oak_gallery_order=2048239149%2C1820834622%2C795234724%2C652166592%2C592293907&_oak_name_id=1100244198933489258&_oak_mp_inf=EMymuean1ogBGi5jYXRlZ29yeV9saXN0XzYyN2NlMzk4YjczZDQwOTQ4ODU0ZmFjMTU5NDFlY2U4INSCzsbuMg%3D%3D&spec_ids=15061%2C16092%2C16080%2C16091%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747662898688_m3w28roym6" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_blazer.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/elegant-long-sleeve-midi-dress-for-women-solid-color-black-ruched--waist-with-tie-detail-round-neck-machine-washable--bodycon-style--nontransparent-fabric-g-601100145083179.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F7bf72949-7e13-435a-a2bd-60281198bbb3.jpg&spec_id=3002&spec_gallery_id=75656&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTU5Mzg&_oak_mp_inf=EKuG%2FcSo1ogBGi5jYXRlZ29yeV9saXN0XzJhY2IzNWViODRmMjRmZGZhYTdhMWRmOWEyZmY0Zjc0IPDT3ITyMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1748598468440_07l6gqlq30" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress5.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/solid-satin-contrast-pyjamas-set-sexig-v-hals-ryggl%C3%B6s-cami-top-elastiska-shorts-dam-nattkl%C3%A4der-g-601099555477841.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fcb53fe42-5c02-434a-93e9-b41568d24bde.jpg&spec_id=15067&spec_gallery_id=2077&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NzUzOQ&_oak_gallery_order=2145725269%2C22539367%2C998261637%2C1765124412%2C1314372300&_oak_name_id=4231281161737574913&_oak_mp_inf=ENGy6qum1ogBGhZnb29kc19venhmbWJfcmVjb21tZW5kII%2F%2B9aj1Mg%3D%3D&spec_ids=15067%2C16084%2C16057%2C2%2C15092%2C15082&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=goods&refer_page_id=10032_1749479682722_ckvikdetaq" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_nightgown.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/-herr--skjorta-med--%C3%A4rm-i-svart-enf%C3%A4rgad--randig-textur-klassisk-spetskrage-maskintv%C3%A4ttbar-kemtv%C3%A4ttbar-normal-passform-f%C3%B6r--och-formell-kl%C3%A4dning-strandkl%C3%A4dsel-stilfull-knappskjorta--tygtextur-g-601100367215162.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F058e104c-941d-485e-9a77-f395fe638531.jpg&spec_id=3002&spec_gallery_id=87557&refer_page_sn=10032&refer_source=10016&freesia_scene=25&_oak_freesia_scene=25&_oak_rec_ext_1=OTA4OQ&_oak_gallery_order=398986079%2C1009205927%2C2019923417%2C1376611023%2C1962858924&_oak_mp_inf=ELr08q6p1ogBGh1nb29kc180djA2OGpfc29sZF9vdXRfc2ltaWxhciCeooqG8jI%3D&spec_ids=3002%2C2001%2C16068&refer_page_el_sn=200970&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=goods&refer_page_id=10032_1748601311081_vdxzmawmv2" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_skirt2.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/axelbandsl%C3%B6s-kjol-med-%C3%B6verlappande-tryck-och--kl%C3%A4nning-f%C3%B6r-familjesammankomster-och-f%C3%B6delsedagsfester-elegant-och-trendig-kl%C3%A4nning-l%C3%A5ng-kvinnokl%C3%A4nning-fest-och-cocktailkl%C3%A4nning-ny-stil-kl%C3%A4nning-kvinnors-aftonkl%C3%A4nning-v%C3%A4rdens-framtr%C3%A4dandekl%C3%A4nning-brudt%C3%A4rnekjol-bal-aftonkl%C3%A4nning-konsertframtr%C3%A4dandekl%C3%A4nning-utdelningsceremoni-kl%C3%A4nning-modebutikskl%C3%A4nning-g-601100105787282.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F2f391f56-494b-4dca-ac14-dbe8171090ad.jpg&spec_id=3002&spec_gallery_id=56667&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NDU0ODY&_oak_gallery_order=534798028%2C1246833106%2C2085894055%2C1794027233%2C1324083529&_oak_mp_inf=EJLPnrKo1ogBGhZnb29kc185aHFicTRfcmVjb21tZW5kILD4w4XyMg%3D%3D&spec_ids=3002&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=goods&refer_page_id=10032_1748600158871_85qpdjoz5j" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress6.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/herrsommar-casual-sports-shorts-med-fickor-100-polyester-enf%C3%A4rgad--front-i-v%C3%A4vd--stretchig-tyg-regular-fit-g-601099620360914.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F924b6eef-bbf4-4f98-813d-530e26aa2a54.jpg&spec_id=15067&spec_gallery_id=6295&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTA0MTE&_oak_gallery_order=481315093%2C1626199221%2C465975475%2C1945742805%2C1442758967&_oak_name_id=3056395405730017192&_oak_mp_inf=ENLF4sqm1ogBGi5jYXRlZ29yeV9saXN0X2Y5ZTgxMzc4ZGUyMTRhNDBhMGYzNjdiMjRiZTc3NzE0IKzqgYXyMg%3D%3D&spec_ids=15067%2C3002%2C15071&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1748599077572_0axzg6b33s" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_short.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/spetsig-kjol-med-smockad-midja-avslappnad-enf%C3%A4rgad-a-linjeformad-kjol-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099580025662.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F9b82270c-d099-44ac-9852-ac07d6919f66.jpg&spec_id=16068&spec_gallery_id=4305&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MzIxNjc&_oak_gallery_order=2005950341%2C2084238967%2C383141576%2C2103043986%2C1332875905&_oak_mp_inf=EL7WxLem1ogBGhZnb29kc182amZraXZfcmVjb21tZW5kILDewZHyMg%3D%3D&spec_ids=16068&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748625079170_tvd8pywfba" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_kjol.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/spetsad-skarvning-h%C3%B6gt-midja-capri-leggings-casual-skinny-stretchiga-tights-leggings-f%C3%B6r--anv%C3%A4ndning-damkl%C3%A4der-g-601099670676569.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Ffbb868f9-f478-4709-b1b7-c1db89c81b7e.jpg&spec_id=2001&spec_gallery_id=9598&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=NjY0Mw&_oak_gallery_order=1197702084%2C329530713%2C1613903171%2C239011716%2C1693444621&_oak_name_id=2539074126587614530&_oak_mp_inf=ENnI4eKm1ogBGi5jYXRlZ29yeV9saXN0XzY1OGY4NGVhNzhjMTRlNTU4MGU2MDAwYjI0MDE4NzFhII%2Flraf1Mg%3D%3D&spec_ids=2001%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=category&refer_page_id=10012_1749476405375_rjg9qljhne" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_stretch_trouser.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/sk%C3%B6rt-med-asymmetriskt-f%C3%A5ll-och-tofsar-elegant-h%C3%B6gmidjat--bakre-sk%C3%B6rt-damkl%C3%A4der-g-601099550011074.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fe2c90680-e64a-488c-9eaa-84e8a975d1d2.jpg&spec_id=16068&spec_gallery_id=3702&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTA5NTA&_oak_gallery_order=597135174%2C763210378%2C305930767%2C819665238%2C1099072047&_oak_mp_inf=EMLdnKmm1ogBGhZnb29kc18yZmllMWRfcmVjb21tZW5kIL2R%2FJHyMg%3D%3D&spec_ids=16068%2C16065%2C3002&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748625765373_4esroueds8" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shorts2.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/retro-trenchcoat-f%C3%B6r-m%C3%A4n-halvformell--enkelkn%C3%A4ppt-%C3%B6verrock-f%C3%B6r-h%C3%B6st-och-vinter-g-601099521219845.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2FFancyalgo%2FVirtualModelMatting%2Fd574cf19be89a1b7b27539923017946c.jpg&spec_id=16078&spec_gallery_id=938&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=Mjk1MTI&_oak_gallery_order=290306869%2C1224138281%2C286185656%2C128568686%2C1018392331&_oak_name_id=5489691578074085590&_oak_mp_inf=EIW6v5um1ogBGi5jYXRlZ29yeV9saXN0X2ZhODZhYjg4YTE5NDRiZDVhNjc4ZmQyNGExMmE1NzE4IK6xh63yMg%3D%3D&spec_ids=16078%2C16091%2C15070%2C16093%2C15100%2C15071%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=4i1phaajp0&refer_page_name=category&refer_page_id=10012_1748682618308_o70xt19384" target="_blank"><img src="~/images/Shopping/Temu/men/Temu_m_rock.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/guipure--v-ringad-delad-t-shirt-vintage-kort%C3%A4rmad-t-shirt-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099565978238.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fe87ae10d-fb11-45fc-8511-5686c695c706.jpg&spec_id=3002&spec_gallery_id=2837&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=ODQzNw&_oak_gallery_order=1030976946%2C1201556478%2C717838310%2C1590524703%2C820787669&_oak_mp_inf=EP6k67Cm1ogBGhZnb29kc19qMGM1cGxfcmVjb21tZW5kILCJyq3yMg%3D%3D&spec_ids=3002%2C16080&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748683957782_kcoy9l3gdw" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_Tshirt.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/colorful-button-front-simple-shirt-versatile-long-sleeve-shirt-for--womens-clothing-g-601099534514704.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fc2380a1f-41f5-4053-b90d-9a0a0359c8f3.jpg&spec_id=16075&spec_gallery_id=3135&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=OTc0MA&_oak_gallery_order=1084105582%2C1595387422%2C554860727%2C1786206704%2C236036147&_oak_name_id=4078142056042298270&_oak_mp_inf=EJD06qGm1ogBGhZnb29kc183dmduZWVfcmVjb21tZW5kIIyi8af1Mg%3D%3D&spec_ids=16075%2C16067%2C16100%2C16086%2C16080%2C2%2C15084%2C3002%2C2001&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=goods&refer_page_id=10032_1749477508757_xdduz6is9f" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shirt3.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/guipure--spaghettiband-romper-elegant-%C3%A4rml%C3%B6s--stil-romper-jumpsuit-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099607238122.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F24053bc4-0580-4edc-a9a3-d59a28028c59.jpg&spec_id=16053&spec_gallery_id=8640&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MjIzMTU&_oak_gallery_order=472339137%2C645521376%2C1127783440%2C516984213%2C839376054&_oak_name_id=8229548694101360429&_oak_mp_inf=EOrLwcSm1ogBGi5jYXRlZ29yeV9saXN0X2MwMmM0ODZhZTY3ZjQzMWFiMzMyNjc1ZTlhMDNiN2Y4IPjE1qf1Mg%3D%3D&spec_ids=16053%2C16068%2C3002%2C16060%2C16084%2C16093&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=category&refer_page_id=10012_1749477072988_877uzj86qm" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress10.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/mens-casual-cotton-linen-drawstring-pants-lightweight-loose-fit-straight-leg-for-summer-fall-versatile-solid-color-g-601099668498583.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F20ff4cbb-baab-4ad1-abb8-f34f88752213.jpg&spec_id=15067&spec_gallery_id=9487&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTI0NTM&_oak_gallery_order=716058210%2C844689512%2C1695120630%2C1844439980%2C1736403050&_oak_name_id=505359992421620033&_oak_mp_inf=EJfR3OGm1ogBGi5jYXRlZ29yeV9saXN0XzFkYzA0ZTQ5ZWQ0ODQxZjk4NjI2ZDU5ZGYyZThiYjEzIN%2Bvgaj1Mg%3D%3D&spec_ids=15067%2C3002%2C16078%2C16085%2C2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=category&refer_page_id=10012_1749477773940_34szh55ad4" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_trouser.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ End shopping Hover Effect Style  --------------->
+
+<!---------------------------- Travel ------------------------------->
+<div class="container-fluid">
+    <h1 class="text-center">Travel somewhere?</h1>
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.cheapoair.com/" target="_blank"><img src="~/images/travel/NewYorkManhattan.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">CheapOair</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.tripadvisor.com/" target="_blank"><img src="~/images/travel/MoulinRouge.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Tripadvisor</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.kayak.com" target="_blank"><img src="~/images/travel/LosAngelesHollywood.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Kayak</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------------------------- Travel ------------------------------->
+<!---------------------------- Travel ------------------------------->
+<div class="container-fluid">
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.expedia.com/" target="_blank"><img src="~/images/travel/LondonBigBen.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Expedia</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.booking.com/flights" target="_blank"><img src="~/images/travel/SanFransisco.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Booking.com</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.momondo.com/flight/" target="_blank"><img src="~/images/travel/Rom.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Momondo</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!----------------------- End Travel ----------------------->
+
+<!---------------------- Food delivery ------------------------->
+<div class="container-fluid">
+    <h1 class="text-center">Hungry?</h1>
+    <div class="row rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.ubereats.com/" target="_blank"><img src="~/images/food/McDonldsBigMac.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Uber Eats Delivery</h2>
+                </div>
+            </div>
+        </div>
+        <div id="box" class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.trycaviar.com/" target="_blank"><img src="~/images/food/CaviarFood.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Caviar</h2>
+                </div>
+            </div>
+        </div>
+        <div id="box" class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://postmates.com/" target="_blank"><img src="~/images/food/GoldBellyFood.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Postmates</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-------------------------- Food delivery -------------------------->
+<!-------------------------- Food delivery -------------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.doordash.com/restaurants-near-me/" target="_blank"><img src="~/images/food/FoodPanda.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Doordash</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.ezcater.com/" target="_blank"><img src="~/images/food/Zomato.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">ezCater</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.bistromd.com/collections/lunch-signature" target="_blank"><img src="~/images/food/HomeBistro.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">BistroMD</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------------------------- End Food delivery -------------------->
+
+<!----------------------- Job Sites  ----------------------->
+<div class="container-fluid">
+    <h1 class="text-center">Looking for a job?</h1>
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.linkedin.com/jobs" target="_blank"><img src="~/images/Jobs/LinkedInJobs.jpg"></a>
+                <!----<div class="containerImg-content">
+                    <h2 class="title">LinkedIn</h2>
+                    <span class="post">Now</span>
+                </div> ---->
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.indeed.com/" target="_blank"><img src="~/images/Jobs/IndeedJobs.jpg"></a>
+                <!----<div class="containerImg-content">
+                    <h2 class="title">Indeed</h2>
+                    <span class="post">Book now</span>
+                </div> ---->
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.monster.com/" target="_blank"><img src="~/images/Jobs/MonsterJobs.jpg"></a>
+                <!----<div class="containerImg-content">
+                    <h2 class="title">Monster</h2>
+                    <span class="post">Now</span>
+                </div> ---->
+            </div>
+        </div>
+    </div>
+</div>
+<!----------------------- End Job Sites  ------------------->
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-56R3HPGS"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+

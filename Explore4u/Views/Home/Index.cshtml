@@ -1,0 +1,1230 @@
+﻿
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!----<script src="~/js/AngularWorldNews/usaNews.js" type="text/javascript"></script>
+<script src="~/js/jquery.editWorld.imagemapster.js" type="text/javascript"></script>
+<script src="~/js/JavaScriptImageMapster.js" type="text/javascript"></script> ---->
+
+<!-- Google Tag Manager -->
+<script>
+    (function (w, d, s, l, i) {
+        w[l] = w[l] || []; w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-56R3HPGS');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FDV46RZ94D"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-FDV46RZ94D');
+</script>
+
+
+<!-- First carousel for ads and more -->
+<div class="container-fluid container-carousel containerMarginTop">
+    <div id="myCarousel" class="carousel slide carousel-fade" data-ride="carousel">
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#myCarousel" data-slide-to="1"></li>
+            <li data-target="#myCarousel" data-slide-to="2"></li>
+            <li data-target="#myCarousel" data-slide-to="3"></li>
+            <li data-target="#myCarousel" data-slide-to="4"></li>
+            <li data-target="#myCarousel" data-slide-to="5"></li>
+        </ol>
+
+        <!-- Carousel for ads -->
+        <div class="carousel-inner" role="listbox">
+            <div class="item active">
+                <img src="../images/background/2FaceRomainLaurent.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="animated flip">
+                        <a href="https://www.saatchiart.com/en-se/art/Digital-Girl-With-The-Golden-Pearl-Frame-included-Edition-of-2/908925/10037963/view" target="_blank">
+                            <img class="adPainting" src="../images/Paintings/Saatchiart/GirlWithTheGoldenPearl.jpg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="../images/background/TheWall.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="animated zoomInDown">
+                        <a href="https://www.saatchiart.com/art/Painting-TRAJECTORY/308283/1995445/view" target="_blank">
+                            <img class="adPainting" src="../images/Paintings/Saatchiart/TRAJECTORY.jpg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="../images/background/Android.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="animated zoomInRight">
+                        <a href="https://www.saatchiart.com/art/Photography-Faith-Coloured-Limited-Edition-of-2-1AP/908925/8404868/view" target="_blank">
+                            <img class="adPainting" src="../images/Paintings/Saatchiart/FaithColoured.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="../images/background/Shanghai.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="animated rotateIn">
+                        <a href="https://www.saatchiart.com/art/Painting-Waiting-No-1216/416833/10258171/view" target="_blank">
+                            <img class="adPainting" src="~/images/Paintings/Saatchiart/WaitingNo1216.jpg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="../images/background/Photo.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="animated zoomInRight">
+                        <a href="https://www.saatchiart.com/en-se/art/Drawing-AMBIGUOUS/303750/1935271/view" target="_blank">
+                            <img class="adPainting" src="~/images/Paintings/Saatchiart/AMBIGUOUS.jpg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="../images/background/Bensinmack.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="animated flip">
+                        <a href="https://www.saatchiart.com/en-se/art/Painting-Tempest-III/30531/4123754/view" target="_blank">
+                            <img class="adPainting" src="../images/Paintings/Saatchiart/TempestIII.jpg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Carousel -->
+        <!-- Left and right controls -->
+        <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+</div>
+
+<!-- Carousel for news papers -->
+<div class="container-fluid backgroundMaps containerMarginTopNews">
+    <div class="row ipadBottom">
+        <div class="col-sm-3 col-md-3 col-lg-3">
+            <h3 class="mobileHeader">Find state and news</h3>
+            <input type="text" id="myInput" onkeyup="myFunctionSearch()" placeholder="Search state..." title="Type in a name" />
+            <div class="searchState">
+                <ul id="myUL">
+                    <li><a id="Top_newspapers" class="selectUSA">Top newspapers</a></li>
+                    <li><a id="Alabama" class="selectUSA">Alabama</a></li>
+                    <li><a id="Alaska" class="selectUSA">Alaska</a></li>
+                    <li><a id="Arizona" class="selectUSA">Arizona</a></li>
+                    <li><a id="Arkansas" class="selectUSA">Arkansas</a></li>
+                    <li><a id="California" class="selectUSA">California</a></li>
+                    <li><a id="Colorado" class="selectUSA">Colorado</a></li>
+                    <li><a id="Connecticut" class="selectUSA">Connecticut</a></li>
+                    <li><a id="Delaware" class="selectUSA">Delaware</a></li>
+                    <li><a id="Florida" class="selectUSA">Florida</a></li>
+                    <li><a id="Georgia" class="selectUSA">Georgia</a></li>
+                    <li><a id="Hawaii" class="selectUSA">Hawaii</a></li>
+                    <li><a id="Idaho" class="selectUSA">Idaho</a></li>
+                    <li><a id="Illinois" class="selectUSA">Illinois</a></li>
+                    <li><a id="Indiana" class="selectUSA">Indiana</a></li>
+                    <li><a id="Iowa" class="selectUSA">Iowa</a></li>
+                    <li><a id="Kansas" class="selectUSA">Kansas</a></li>
+                    <li><a id="Kentucky" class="selectUSA">Kentucky</a></li>
+                    <li><a id="Louisiana" class="selectUSA">Louisiana</a></li>
+                    <li><a id="Maine" class="selectUSA">Maine</a></li>
+                    <li><a id="Maryland" class="selectUSA">Maryland</a></li>
+                    <li><a id="Massachusetts" class="selectUSA">Massachusetts</a></li>
+                    <li><a id="Michigan" class="selectUSA">Michigan</a></li>
+                    <li><a id="Minnesota" class="selectUSA">Minnesota</a></li>
+                    <li><a id="Mississippi" class="selectUSA">Mississippi</a></li>
+                    <li><a id="Missouri" class="selectUSA">Missouri</a></li>
+                    <li><a id="Montana" class="selectUSA">Montana</a></li>
+                    <li><a id="Nebraska" class="selectUSA">Nebraska</a></li>
+                    <li><a id="Nevada" class="selectUSA">Nevada</a></li>
+                    <li><a id="New Hampshire" class="selectUSA">New Hampshire</a></li>
+                    <li><a id="New Jersey" class="selectUSA">New Jersey</a></li>
+                    <li><a id="New Mexico" class="selectUSA">New Mexico</a></li>
+                    <li><a id="New York" class="selectUSA">New York</a></li>
+                    <li><a id="New York City" class="selectUSA">New York City</a></li>
+                    <li><a id="North Carolina" class="selectUSA">North Carolina</a></li>
+                    <li><a id="North Dakota" class="selectUSA">North Dakota</a></li>
+                    <li><a id="Ohio" class="selectUSA">Ohio</a></li>
+                    <li><a id="Oklahoma" class="selectUSA">Oklahoma</a></li>
+                    <li><a id="Oregon" class="selectUSA">Oregon</a></li>
+                    <li><a id="Pennsylvania" class="selectUSA">Pennsylvania</a></li>
+                    <li><a id="Puerto Rico" class="selectUSA">Puerto Rico</a></li>
+                    <li><a id="Rhode Island" class="selectUSA">Rhode Island</a></li>
+                    <li><a id="South Carolina" class="selectUSA">South Carolina</a></li>
+                    <li><a id="South Dakota" class="selectUSA">South Dakota</a></li>
+                    <li><a id="Tennessee" class="selectUSA">Tennessee</a></li>
+                    <li><a id="Texas" class="selectUSA">Texas</a></li>
+                    <li><a id="Utah" class="selectUSA">Utah</a></li>
+                    <li><a id="Vermont" class="selectUSA">Vermont</a></li>
+                    <li><a id="Virginia" class="selectUSA">Virginia</a></li>
+                    <li><a id="Washington DC" class="selectUSA">Washington DC</a></li>
+                    <li><a id="Washington State" class="selectUSA">Washington State</a></li>
+                    <li><a id="West Virginia" class="selectUSA">West Virginia</a></li>
+                    <li><a id="Wisconsin" class="selectUSA">Wisconsin</a></li>
+                    <li><a id="Wyoming" class="selectUSA">Wyoming</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-sm-7 col-md-7 col-lg-7">
+            <img id="world" src="~/images/USA2b.png" usemap="#world" style="width:100%; height:auto" />
+            <map id="usa_image_map" name="world">
+                <area data-popupmenu="wa" coords="59,40, 57,40, 54,40, 53,39, 55,35, 59,31, 56,28, 54,26, 49,25, 44,23, 43,21, 39,22, 39,32, 36,36, 37,40, 42,44, 42,50, 46,54, 47,63, 50,67, 56,66, 60,65, 64,68, 82,68, 89,69, 107,72, 115,29, 98,27, 90,24, 79,20, 68,18, 64,17, 62,20, 61,27, 61,34, 61,37, 62,40" shape="poly" alt="#" full="Washington State" state="Washington State" href="#" />
+                <area data-popupmenu="ca" coords="99,239, 50,166, 62,124, 17,112, 16,118, 12,122, 9,130, 9,137, 9,145, 8,153, 8,157, 11,162, 15,165, 16,170, 20,172, 21,178, 18,183, 18,189, 20,195, 17,202, 19,208, 24,213, 26,224, 27,231, 31,234, 38,234, 39,239, 42,240, 48,243, 49,246, 56,248, 58,253, 59,261, 61,266, 64,268, 74,270, 83,273, 91,275, 92,270, 91,266, 93,262, 98,257, 101,253, 104,251, 100,243, 100,242" shape="poly" alt="#" full="California" state="California" href="#" />
+                <area data-popupmenu="nv" coords="49,164,62,123,125,137,109,224,100,223,98,238,51,168," shape="poly" alt="#" full="Nevada" state="Nevada" href="#" />
+                <area data-popupmenu="or" coords="43,52, 35,56, 34,60, 30,73, 24,81, 21,89, 15,95, 15,102, 17,109, 91,131, 96,115, 98,109, 103,101, 100,96, 108,83, 110,79, 108,72, 80,67, 65,68, 58,67, 51,65, 48,65, 46,59, 46,56, 46,53" shape="poly" alt="#" full="Oregon" state="Oregon" href="#" />
+                <area data-popupmenu="id" coords="126,32, 115,30, 108,73, 110,78, 100,98, 99,104, 92,131, 158,145, 165,104, 149,107, 146,107, 144,104, 140,84, 132,86, 132,76, 138,70, 133,68, 130,64, 126,59, 124,50, 124,43, 125,36, 126,35" shape="poly" alt="#" full="Idaho" state="Idaho" href="#" />
+                <area data-popupmenu="mt" coords="124,33,121,41,123,48,125,54,125,60,132,66,134,72,131,76,131,83,137,84,140,93,141,100,145,105,153,105,162,103,165,98,205,103,237,106,240,77,241,51,194,46,148,38,128,33," shape="poly" alt="#" full="Montana" state="Montana" href="#" />
+                <area data-popupmenu="wy" coords="164,98,155,158,232,168,237,107," shape="poly" alt="#" full="Wyoming" state="Wyoming" href="#" />
+                <area data-popupmenu="ut" coords="126,139, 127,138, 112,213, 170,222, 178,163, 157,158, 157,143, 130,138," shape="poly" alt="#" full="Utah" state="Utah" href="#" />
+                <area data-popupmenu="az" coords="111,212,170,221,158,303,148,304,130,295,115,289,99,281,91,274,92,264,98,256,102,251,98,239,99,224,107,225" shape="poly" alt="#" full="Arizona" state="Arizona" href="#" />
+                <area data-popupmenu="nm" coords="241,230,235,304,182,300,166,298,164,304,159,305,169,221" shape="poly" alt="#" full="New Mexico" state="New Mexico" href="#" />
+                <area data-popupmenu="co" coords="176,162,168,221,250,230,254,168," shape="poly" alt="#" full="Colorado" state="Colorado" href="#" />
+                <area data-popupmenu="ne" coords="235,136,233,167,256,169,254,184,298,184,320,185,332,185,329,181,329,176,325,176,325,169,324,165,322,160,320,154,318,148,317,144,311,143,305,141,299,141,292,139,259,137," shape="poly" alt="#" full="Nebraska" state="Nebraska" href="#" />
+                <area data-popupmenu="sd" coords="238,95,236,137,292,140,299,141,306,142,312,144,315,144,317,141,318,131,318,126,318,118,317,112,316,106,316,102,316,97," shape="poly" alt="#" full="South Dakota" state="South Dakota" href="#" />
+                <area data-popupmenu="nd" coords="243,51,240,94,315,97,317,94,311,56," shape="poly" alt="#" full="North Dakota" state="North Dakota" href="#" />
+                <area data-popupmenu="ks" coords="254,185,330,186,338,189,334,196,339,199,341,234,304,234,267,232,251,232,252,223" shape="poly" alt="#" full="Kansas" state="Kansas" href="#" />
+                <area data-popupmenu="ok" coords="277,267,276,240,242,237,242,231,259,232,283,233,297,233,316,234,341,234,340,245,343,253,344,263,344,271,342,282,318,282,294,278,277,272" shape="poly" alt="#" full="Oklahoma" state="Oklahoma" href="#" />
+                <area data-popupmenu="tx" coords="345,282,349,284,349,305,353,317,355,324,354,335,345,339,339,337,334,341,337,347,322,353,311,361,301,369,299,375,300,384,300,392,287,392,279,382,274,370,269,361,265,352,257,344,255,336,246,334,238,335,234,339,227,345,216,337,213,330,213,323,205,315,198,310,191,301,235,305,242,237,277,240,276,270,290,277,309,279,321,281,341,284" shape="poly" alt="#" full="Texas" state="Texas" href="#" />
+                <area data-popupmenu="la" coords="349,292,385,290,387,296,388,303,384,312,382,321,405,320,407,326,395,327,396,332,402,338,396,343,385,343,379,338,360,337,354,337,355,321,352,314,351,307,349,301,349,298" shape="poly" alt="#" full="Louisiana" state="Louisiana" href="#" />
+                <area data-popupmenu="ar" coords="340,246,341,240,396,239,393,245,403,243,396,261,389,274,384,284,386,291,364,292,350,292,350,284,344,284,344,253" shape="poly" alt="#" full="Arkansas" state="Arkansas" href="#" />
+                <area data-popupmenu="mo" coords="327,179,376,179,375,185,379,192,384,195,387,200,394,203,391,212,398,217,407,231,402,238,402,244,393,246,395,238,341,242,340,200,337,196,336,190,329,184,327,179" shape="poly" alt="#" full="Missouri" state="Missouri" href="#" />
+                <area data-popupmenu="ia" coords="319,133,327,135,379,134,377,140,388,154,389,159,383,164,382,169,376,179,327,180,324,168,316,146,318,140,317,141" shape="poly" alt="#" full="Iowa" state="Iowa" href="#" />
+                <area data-popupmenu="mn" coords="366,65,379,65,379,70,362,78,364,87,363,96,360,104,361,116,372,126,378,133,327,134,321,136,314,56,339,54,343,60,359,60" shape="poly" alt="#" full="Minnesota" state="Minnesota" href="#" />
+                <area data-popupmenu="wi" coords="384,148,377,141,379,134,373,126,367,120,360,115,359,106,358,102,364,93,363,84,374,83,378,86,382,89,387,90,412,97,412,104,407,109,410,114,413,117,412,121,410,127,409,134,410,141,412,148" shape="poly" alt="#" full="Wisconsin" state="Wisconsin" href="#" />
+                <area data-popupmenu="il" coords="404,229,398,218,391,212,391,207,392,204,386,201,383,195,377,191,375,184,376,176,378,175,380,167,385,163,388,159,388,154,383,148,410,148,413,153,419,158,423,200,419,208,418,212,422,216,422,220,412,226,416,229,409,226" shape="poly" alt="#" full="Illinois" state="Illinois" href="#" />
+                <area data-popupmenu="ky" coords="406,233,403,238,405,228,408,226,412,229,415,224,419,219,427,214,437,209,442,212,445,202,447,199,451,198,452,195,455,193,459,198,462,199,473,198,483,198,483,205,488,214,481,219,474,228,420,234,420,236,404,239" shape="poly" alt="#" full="Kentucky" state="Kentucky" href="#" />
+                <area data-popupmenu="tn" coords="495,227,492,232,473,245,469,249,468,254,394,262,400,249,403,239,419,237,421,234" shape="poly" alt="#" full="Tennessee" state="Tennessee" href="#" />
+                <area data-popupmenu="ms" coords="383,285,394,262,422,259,423,320,415,324,405,328,404,320,382,320,387,306,387,298,384,291" shape="poly" alt="#" full="Mississippi" state="Mississippi" href="#" />
+                <area data-popupmenu="al" coords="435,318,433,322,421,320,422,259,452,256,465,299,461,302,466,312,464,315,455,317,442,317,435,318" shape="poly" alt="#" full="Alabama" state="Alabama" href="#" />
+                <area data-popupmenu="ga" coords="480,253,480,259,487,260,501,273,508,282,509,289,510,295,510,303,507,310,504,317,467,319,465,309,462,304,464,295,450,255,467,255,480,253" shape="poly" alt="#" full="Georgia" state="Georgia" href="#" />
+                <area data-popupmenu="fl" coords="535,381,535,388,527,386,526,381,520,381,516,372,513,367,505,366,504,358,503,353,502,343,497,336,490,332,483,325,474,325,468,328,464,331,459,324,452,321,433,322,432,317,467,315,470,318,503,317,504,310,508,309,518,338,525,346,528,358,535,364,539,374,537,381" shape="poly" alt="#" full="Florida" state="Florida" href="#" />
+                <area data-popupmenu="sc" coords="508,283,487,260,480,259,479,253,485,248,506,247,509,249,519,249,527,251,534,255,532,260,528,269,523,276,515,280" shape="poly" alt="#" full="South Carolina" state="South Carolina" href="#" />
+                <area data-popupmenu="nc" coords="555,217,552,221,553,227,561,226,562,228,549,231,555,236,551,242,545,247,535,257,523,250,515,250,507,250,506,247,487,248,480,253,466,255,470,248,491,233,495,227,551,218" shape="poly" alt="#" full="North Carolina" state="North Carolina" href="#" />
+                <area data-popupmenu="va" coords="478,223,486,215,503,212,508,209,511,202,515,195,519,193,525,187,526,179,531,180,534,177,542,182,544,189,550,194,550,200,551,205,554,209,559,211,557,217,548,219,539,221,473,229" shape="poly" alt="#" full="Virginia" state="Virginia" href="#" />
+                <area data-popupmenu="wv" coords="485,215,482,206,480,199,483,197,481,199,486,195,485,188,494,183,496,179,498,167,498,162,503,175,512,175,515,179,520,176,524,175,533,173,533,178,527,180,523,191,515,194,513,201,509,209,503,214,492,214" shape="poly" alt="#" full="West Virginia" state="West Virginia" href="#" />
+                <area data-popupmenu="oh" coords="450,153,462,152,466,154,471,155,479,156,483,155,491,152,497,148,499,172,496,180,494,184,487,190,485,197,483,200,478,197,464,198,461,197,459,194,455,198" shape="poly" alt="#" full="Ohio" state="Ohio" href="#" />
+                <area data-popupmenu="in" coords="418,157,422,160,425,160,429,159,432,154,451,154,454,196,454,199,450,199,442,211,437,211,428,215,421,219,417,215,423,204" shape="poly" alt="#" full="Indiana" state="Indiana" href="#" />
+                <area data-popupmenu="mi" coords="429,155,434,146,434,141,434,138,432,133,427,127,427,125,431,121,431,116,432,113,436,108,438,105,438,100,441,95,447,98,451,99,457,103,455,110,453,117,454,121,459,121,463,120,467,122,468,126,470,134,464,139,460,145,466,153" shape="poly" alt="#" full="Michigan" state="Michigan" href="#" />
+                <area data-popupmenu="mi" coords="383,89,387,84,393,80,399,80,405,80,408,81,415,85,420,86,428,83,438,82,447,85,439,89,430,90,423,91,417,93,413,97" shape="poly" alt="#" full="Michigan" state="Michigan" href="#" />
+                <area data-popupmenu="pa" coords="561,141,556,149,561,157,562,161,559,165,513,174,513,176,500,176,497,150,507,142,552,133" shape="poly" alt="#" full="Pennsylvania" state="Pennsylvania" href="#" />
+                <area data-popupmenu="ny" coords="507,144,507,136,509,133,512,126,510,121,512,118,518,118,526,121,532,120,536,117,538,109,539,99,544,94,549,89,554,88,565,86,571,115,571,127,571,135,573,140,572,144,562,141,555,140,551,134,552,134" shape="poly" alt="#" full="New York" state="New York" href="#" />
+                <area data-popupmenu="vt" coords="583,88,579,92,580,114,572,117,564,88,579,85,583,84" shape="poly" alt="#" full="Vermont" state="Vermont" href="#" />
+                <area data-popupmenu="vt" coords="474,69,542,94" shape="rect" alt="#" full="Vermont" state="Vermont" href="#" />
+                <area data-popupmenu="nh" coords="594,102,592,111,578,115,579,89,583,87,583,81,586,79" shape="poly" alt="#" full="New Hampshire" state="New Hampshire" href="#" />
+                <area data-popupmenu="nh" coords="519,44,583,69" shape="rect" alt="alt" full="New Hampshire" state="New Hampshire" href="#" />
+                <area data-popupmenu="ma" coords="600,120,602,124,599,129,594,122,570,128,571,117,591,111,592,114,591,111" shape="poly" alt="#" full="Massachusetts" state="Massachusetts" href="#" />
+                <area data-popupmenu="ma" coords="600,97,638,121" shape="rect" alt="#" full="Massachusetts" state="Massachusetts" href="#" />
+                <area data-popupmenu="me" coords="586,79,590,72,593,67,595,60,595,51,598,42,607,41,610,52,612,59,618,64,622,68,616,74,611,75,607,82,603,86,597,92,595,104" shape="poly" alt="#" full="Maine" state="Maine" href="#" />
+                <area data-popupmenu="ri" coords="592,132,588,123,592,121,600,129" shape="poly" alt="#" full="Rhode Island" state="Rhode Island" href="#" />
+                <area data-popupmenu="ri" coords="588,134,626,158" shape="rect" alt="#" full="Rhode Island" state="Rhode Island" href="#" />
+                <area data-popupmenu="ct" coords="591,133,589,124,571,129,574,139" shape="poly" alt="#" full="Connecticut" state="Connecticut" href="#" />
+                <area data-popupmenu="ct" coords="573,158,630,184" shape="rect" alt="#" full="Connecticut" state="Connecticut" href="#" />
+                <area data-popupmenu="nj" coords="555,170,554,167,559,164,563,157,556,149,561,140,572,144,567,150,568,156,568,162,566,168,561,172" shape="poly" alt="#" full="New Jersey" state="New Jersey" href="#" />
+                <area data-popupmenu="nj" coords="573,185,630,209" shape="rect" alt="#" full="New Jersey" state="New Jersey" href="#" />
+                <area data-popupmenu="nyc" coords="564,262,611,312" shape="rect" alt="#" full="New York City" state="New York City" href="#" />
+                <area data-popupmenu="de" coords="565,186,566,186,563,180,561,172,556,174,559,183,563,185,556,177,559,183" shape="poly" alt="#" full="Delaware" state="Delaware" href="#" />
+                <area data-popupmenu="de" coords="573,210,630,235" shape="rect" alt="#" full="Delaware" state="Delaware" href="#" />
+                <area data-popupmenu="md" coords="554,166,557,183,563,184,564,194,556,193,550,175,546,178,548,187,543,188,540,180,535,178,532,175,518,178,513,182,511,175,524,172" shape="poly" alt="#" full="Maryland" state="Maryland" href="#" />
+                <!----<area data-popupmenu="md" coords="557,205,631,227" shape="rect" alt="#" full="Maryland" state="Maryland" href="#" />  ---->
+                <area data-popupmenu="dc" coords="567,320,610,363" shape="rect" alt="#" full="Washington DC" state="Washington DC" href="#" />
+                <area data-popupmenu="ak" coords="19,312,114,391" shape="rect" alt="#" full="Alaska" state="Alaska" href="#" />
+                <area data-popupmenu="hi" coords="117,325,190,385" shape="rect" alt="#" full="Hawaii" state="Hawaii" href="#" />
+                <area data-popupmenu="pr" coords="347,361,454,390" shape="rect" alt="#" full="Puerto Rico" state="Puerto Rico" href="#" style="background:transparent;" />
+                <area data-popupmenu="topnews" coords="407,15,551,47" shape="rect" full="Top_newspapers" state="Top_newspapers" alt="#" href="#" />
+            </map>
+
+            <div ng-controller="usaController">
+                <ul id="topnews" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Top Newspapers<img class="rightarrowclass" style="border:0;" src="../Flags/USA/usaflag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in ustopnews">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="pr" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Puerto Rico<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Puerto_rico_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in puerto">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="hi" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Hawaii<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Hawaii_flag.png"></a>
+                    </li>
+                    <li ng-repeat="paper in hawaii">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ak" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Alaska<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Alaska_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in alaska">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="dc" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Washington DC<img class="rightarrowclass" style="border:0;" /></a>
+                    </li>
+                    <li ng-repeat="paper in washingtondc">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="md" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Maryland<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Maryland_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in maryland">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="de" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Delaware<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Delaware_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in delaware">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nyc" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">New York City<img class="rightarrowclass" style="border:0;" src="../Flags/USA/NY_City_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in nyc">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nj" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">New Jersey<img class="rightarrowclass" style="border:0;" src="../Flags/USA/New_jersey_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in newJersey">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ct" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Connecticut<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Connecticut_flag.png" /></a>
+                    </li>
+                    <li>
+                    <li ng-repeat="paper in connecticut">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ri" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Rhode Island<img class="rightarrowclass" style="border:0;" src="../Flags/USA/rhode_island_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in rhodeIsland">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="me" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Maine<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Main_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in maine">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ma" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#"><span style="font-size:12px;">Massachusetts</span><img class="rightarrowclass" style="border:0;" src="../Flags/USA/Massachusetts_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in massachusetts">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nh" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#"><span style="font-size:12px;">New Hampshire</span><img class="rightarrowclass" style="border:0;" src="../Flags/USA/New_Hampshire_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in newHampshire">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="vt" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Vermont<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Vermont_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in vermont">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ny" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">New York<img class="rightarrowclass" style="border:0;" src="../Flags/USA/New_York_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in newYork">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="pa" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Pennsylvania<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Pennsylvania_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in pennsylvania">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="mi" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Michigan<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Michigan_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in michigan">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="in" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Indiana<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Indiana_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in indiana">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="oh" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Ohio<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Ohio_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in ohio">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="wv" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">W. Virginia<img class="rightarrowclass" style="border:0;" src="../Flags/USA/West_Virginia_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in wVirginia">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="va" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Virginia<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Virginia_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in virginia">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nc" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">N. Carolina<img class="rightarrowclass" style="border:0;" src="../Flags/USA/North_Carolina_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in nCarolina">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="sc" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">S. Carolina<img class="rightarrowclass" style="border:0;" src="../Flags/USA/South_Carolina_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in sCarolina">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="fl" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Florida<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Florida_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in florida">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ga" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Georgia<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Georgia_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in georgia">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="al" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Alabama<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Alabama_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in alabama">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ms" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Mississippi<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Mississippi_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in mississippi">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="tn" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Tennessee<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Tennessee_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in tennessee">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ky" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Kentucky<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Kentucky_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in kentucky">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="il" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Illinois<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Illinois_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in illinois">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="wi" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Wisconsin<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Wisconsin_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in wisconsin">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="mn" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Minnesota<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Minnesota_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in minnesota">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ia" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Iowa<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Iowa_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in iowa">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="mo" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Missouri<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Missouri_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in missouri">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ar" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Arkansas<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Arkansas_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in arkansas">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="la" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Louisiana<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Lousiana_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in louisiana">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="tx" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Texas<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Texas_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in texas">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ok" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Oklahoma<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Oklahoma_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in oklahoma">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ks" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Kansas<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Kansas_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in kansas">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nd" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">North Dakota<img class="rightarrowclass" style="border:0;" src="../Flags/USA/North_dakota_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in nDakota">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="sd" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">South Dakota<img class="rightarrowclass" style="border:0;" src="../Flags/USA/South_dakota_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in sDakota">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ne" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Nebraska<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Nebraska_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in nebraska">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="co" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Colorado<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Colorado_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in colorado">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nm" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">New Mexico<img class="rightarrowclass" style="border:0;" src="../Flags/USA/New_mexico_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in newMexico">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="az" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Arizona<img class="rightarrowclass" style="border:0;" src="../Flags/USA/arizona_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in arizona">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ut" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Utah<img class="rightarrowclass" style="border:0;" src="../Flags/USA/utah_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in utah">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="wy" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Wyoming<img class="rightarrowclass" style="border:0;" src="../Flags/USA/wyoming_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in wyoming">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="mt" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Montana<img class="rightarrowclass" style="border:0;" src="../Flags/USA/montana_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in montana">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="id" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Idaho<img class="rightarrowclass" style="border:0;" src="../Flags/USA/idaho_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in idaho">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="wa" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Washington<img class="rightarrowclass" style="border:0;" src="../Flags/USA/washington_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in washingtonState">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="or" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Oregon<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Oregon_flag.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in oregon">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="ca" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">California<img class="rightarrowclass" style="border:0;" src="../Flags/USA/CALIFORNIA-FLAG-29.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in california">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+
+                <ul id="nv" class="jqpopupmenu" style="visibility: visible; z-index: 1001; left: 0px; top: 0px; display: none;">
+                    <li>
+                        <a id="popup-on" href="#">Nevada<img class="rightarrowclass" style="border:0;" src="../Flags/USA/Nevada.png" /></a>
+                    </li>
+                    <li ng-repeat="paper in nevada">
+                        <a href="{{paper.news}}" target="_blank">{{paper.name}}</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-sm-2 col-md-2 col-lg-2">
+            <a target="_blank" href="http://edition.cnn.com/video/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/cnn.png" title="CNN World" width="53" height="53" /></a>
+            <a target="_blank" href="http://video.foxnews.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Fox.png" title="Fox News" width="53" height="53" /></a>
+            <a target="_blank" href="http://abcnews.go.com/video/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/abc.png" title="ABC News" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.cbsnews.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/cbs.png" title="CBS News" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.bbc.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/bbc.png" title="BBC World" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.dw.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/DW.PNG" title="DW World" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.nbcnews.com/id/3032525/ns/us_news/" class="highlightit"><img class="mobilApp" src="pic/newsapps/nbc.png" title="NBC News" width="53" height="53" /></a>
+            <a target="_blank" href="http://america.aljazeera.com/watch.html" class="highlightit"><img class="mobilApp" src="../pic/newsapps/aljaz.png" title="Al Jazeera" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.france24.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Fr24.png" title="MSN News" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.reuters.com/news/video/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Reut.png" title="Reuters" width="53" height="53" /></a>
+            <a target="_blank" href="http://www.cbc.ca/player/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/cbc.png" title="CBC News" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.ctvnews.ca/video/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/ctv.png" title="CTV News" width="53" height="53" /></a>
+            <a target="_blank" href="http://news.sky.com/us/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/Sky.png" title="Sky News" width="53" height="53" /></a>
+            <a target="_blank" href="http://espn.go.com/" class="highlightit"><img class="mobilApp" src="../pic/newsapps/espn.png" title="ESPN" width="53" height="53" /></a>
+            <a target="_blank" href="https://www.msn.com/en-us/news/world" class="highlightit"><img class="mobilApp" src="../pic/newsapps/msn.png" title="MSN News" width="53" height="53" /></a>
+        </div>
+    </div>
+</div>
+
+<!------------------ Marketing messaging Shopping Food Travel Jobs  -------------------->
+
+<!------------------ Shopping Hover Effect Style --------------->
+<h1 class="text-center">Time for shopping</h1>
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/elegant-womens-v-neck-laser-engraved-lace-applique-a-line-dress-solid-color-polyester-100-90g-m2-with-contrast-lace-for-adult-g-601100116720358.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F2df3b7d6-e1d9-420c-865e-0cc262f18aac.jpg&spec_id=2001&spec_gallery_id=63842&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTU2ODI&_oak_gallery_order=1148063952%2C121052193%2C323937094%2C1879348183%2C743951798&_oak_name_id=1365702453367175975&_oak_mp_inf=EOb1ubeo1ogBGi5jYXRlZ29yeV9saXN0XzkxZGJjYjEyNjAzMTRkYTliZDZjNjI5OTQ1MjllZjc2IPLotKPtMg%3D%3D&spec_ids=2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z8utc82du9&refer_page_name=category&refer_page_id=10012_1747320646174_opfsxcbffy" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress.webp"></a>
+            <!---  <div class="pictureBox-content">
+            </div> --->
+            <a href="https://www.temu.com/se/kvinnors-avslappnad-v-ringad-t-shirt-med-korsbaksn%C3%A4t-kort%C3%A4rmad-enf%C3%A4rgad-svart-stilren-och-m%C3%A5ngsidig-f%C3%B6r-avslappnad-kl%C3%A4dsel-sommar%C3%B6nskap--andningsbar-tyg-g-601100382895315.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fd5474e44-7a0c-4da5-9281-6125a867ddb0.jpg&spec_id=2001&spec_gallery_id=88465&refer_page_sn=10005&refer_source=0&freesia_scene=1&_oak_freesia_scene=1&_oak_rec_ext_1=ODA4OQ&_oak_gallery_order=126744022%2C1429172899%2C1263259251%2C2066207153%2C466126725&_oak_name_id=3261237549962688581&_oak_mp_inf=ENP5r7ap1ogBGiA2ZTVlNDI0NDlmZDY0MjU4YjJlZjRiZjgwMDg0YzNiOSDn0fWm7TI%3D&spec_ids=2001%2C3002&refer_page_el_sn=200024&_x_sessn_id=ocaqd38ye6&refer_page_name=home&refer_page_id=10005_1747327998195_tdgadg6iug" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shirt.webp" alt=""></a>
+            <!--- <div class="pictureBox-content">
+            </div>  --->
+            <a href="https://www.temu.com/se/ruched-bodycon-tank-dress-elegant-sleeveless-dress-for-party-banquet-womens-clothing-g-601099534956272.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2FFancyalgo%2FVirtualModelMatting%2Fae99ced4a4b5e337f1e7e09f04817bcb.jpg&spec_id=3002&spec_gallery_id=1591&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTY2MTA&_oak_gallery_order=996226891%2C1258221836%2C1568299167%2C4613007%2C1850334789&_oak_name_id=4498539002453283271&_oak_mp_inf=EPDthaKm1ogBGi5jYXRlZ29yeV9saXN0X2FkYmEwOTMzNzZmYzQyYzM5MWM0NWEwZDFjYjg1M2YxIPCgm6ntMg%3D%3D&spec_ids=3002%2C16086%2C16056%2C2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z8utc82du9&refer_page_name=category&refer_page_id=10012_1747332811142_4qtpfpvwpx" target="_blank"> <img src="~/images/Shopping/Temu/Temu_w_dress2.webp" alt=""></a>
+            <!--- <div class="pictureBox-content">
+            </div>  --->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/damernas-lediga-tunicakl%C3%A4nning-med-hj%C3%A4rtem%C3%B6nster-tr%C3%B6jtyg-polyester-70-rayon-25-elastan-5-bes%C3%A4ttning-hals-%C3%A4rmh%C3%A5l-med--detalj-f%C3%B6r-v%C3%A5r--h%C3%B6st-g-601099822620494.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F0c467730-d0a0-4b62-9634-02b2ceff8af2.jpg&spec_id=16080&spec_gallery_id=22813&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTE2MzU&_oak_gallery_order=1187776081%2C1469395678%2C760818936%2C983705521%2C1331597549&_oak_name_id=4264995051957073129&_oak_mp_inf=EM6%2Bm6un1ogBGi5jYXRlZ29yeV9saXN0X2RiMzBhOTY4MGRkYzRhODlhZjI5Y2NhY2ZiZmQyNDlmILLu68LuMg%3D%3D&spec_ids=16080%2C16087&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747654999466_ru1qj4r3qw" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress4.webp"></a>
+            <!---<div class="pictureBox-content">
+            </div>--->
+            <a href="https://www.temu.com/se/reversibla-elastiska-shorts-i-kvinnors-snygga-v%C3%A5rkollektion-g-601099983042645.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F23f404b8-a4e9-4082-8935-255e75cfc103.jpg&spec_id=26713&spec_gallery_id=67868&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTcyNDY&_oak_gallery_order=105594677%2C1977313715%2C807702826%2C62876424%2C1235686200&_oak_name_id=1880329537682106632&_oak_mp_inf=ENXw2ven1ogBGi5jYXRlZ29yeV9saXN0XzEyZTYxZWFmOTk2MjQyZTBhMTc4ZGIxODdmODUzNDcwIPbo%2FcHuMg%3D%3D&spec_ids=26713&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653195863_xj638bce4c" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shorts.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/stilfull-beigef%C3%A4rgad-damblazer-l%C3%A5ng%C3%A4rmad-knappframkant-x---maskintv%C3%A4ttbar-enf%C3%A4rgad--f%C3%B6r-kontors--vardagsoutfits-p%C3%A5-v%C3%A5r--h%C3%B6st-g-601100216440256.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F4b45201b-2d3d-4532-b218-ecfff2a459cf.jpg&spec_id=16078&spec_gallery_id=70526&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MjAyMjk&_oak_gallery_order=1614254688%2C692793614%2C259251184%2C2011417061%2C131754841&_oak_name_id=5164137192737240615&_oak_mp_inf=EMCrgOeo1ogBGi5jYXRlZ29yeV9saXN0XzNjMGFhNGM0OWM4MTQxMDdhMjc2YTYyZjdhNDk2OGVmIOWkjsLuMg%3D%3D&spec_ids=16078%2C3002%2C15066%2C16080&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653465729_viy64i8yit" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_jacket.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/-triangel-2--set-bikini-metalldekor--v-halsband-rygg-ryggl%C3%B6s-h%C3%B6gskurna-baddr%C3%A4kter-damkl%C3%A4der-och-badkl%C3%A4der-g-601099532863835.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2FFancyalgo%2FVirtualModelMatting%2F9f1fde25f347919d5d429cedbd6b1457.jpg&spec_id=15060&spec_gallery_id=2248&refer_page_sn=10009&refer_source=0&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=ODUxNA&_oak_gallery_order=693105315%2C79794771%2C1380832180%2C544570724%2C230515264&_oak_name_id=503124826170554970&_oak_mp_inf=ENuShqGm1ogBGiAyODcxMDMzOGM4YzE0ODc2YjhlYjE0YzA1NmFhZDFmMyDa0a7G7jI%3D&spec_ids=15060&search_key=bikini%20set%20kvinna&refer_page_el_sn=200049&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=search_result&refer_page_id=10009_1747661828648_9bt72dfdoo" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_bikini2.webp"></a>
+            <!---  <div class="pictureBox-content">
+                    </div> --->
+            <a href="https://www.temu.com/se/herrskjorta-med-byxor--f%C3%B6r-br%C3%B6llop-sammankomster-och-fester-g-601099924048185.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F356332cd-d5cc-4072-bdd3-c473d7c7e01f.jpg&spec_id=15060&spec_gallery_id=76966&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=NDc0MTU&_oak_gallery_order=360411479%2C571998987%2C1243311458%2C2131939095%2C1235272660&_oak_name_id=3843558679441430053&_oak_mp_inf=ELmSytun1ogBGi5jYXRlZ29yeV9saXN0XzYyN2NlMzk4YjczZDQwOTQ4ODU0ZmFjMTU5NDFlY2U4INeCzsbuMg%3D%3D&spec_ids=15060%2C3002%2C16080&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747662898688_m3w28roym6" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_kostym.webp"></a>
+            <!---  <div class="pictureBox-content">
+                   </div> --->
+            <a href="https://www.temu.com/se/viskos--f%C3%B6r-v%C3%A5r--casual-kl%C3%A4dsel-elegant-svart-stickad-kofta-f%C3%B6r-kvinnor-chic-kort%C3%A4rmad---med-%C3%B6gladetaljer-andningsbar-viskos--f%C3%B6r-v%C3%A5r--casual-kl%C3%A4dsel-g-601099880932615.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F5bff6cfd-71c6-4507-85e2-c2774d30b109.jpg&spec_id=15067&spec_gallery_id=32486&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTg1NDM&_oak_gallery_order=1550947521%2C1954453512%2C984522319%2C883956442%2C2035052739&_oak_name_id=6808013612339637302&_oak_mp_inf=EIfKgsen1ogBGi5jYXRlZ29yeV9saXN0X2M1NGQ4NzI1NmJhOTQ2YjFhNTg2YmQ0ZGI3YzRjNGM4IIPan8LuMg%3D%3D&spec_ids=15067%2C16100%2C16102%2C16080%2C16068%2C2001%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653751120_7vnk917d1a" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_cardigan.webp"></a>
+            <!---  <div class="pictureBox-content">
+                   </div> --->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/mens-casual-business--light-blue-solid-color-regular-fit-with-notch-lapel-single-button-closure-side-pockets-for-office--dates--singlebutton--classic-suit-style-g-601099971089366.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fd94431e8-b3a0-4331-840d-d3e96c642920.jpg&spec_id=16092&spec_gallery_id=94967&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NDQyOTI&_oak_gallery_order=1100578514%2C414621082%2C757024882%2C1641224695%2C1153765517&_oak_mp_inf=ENangfKn1ogBGhZnb29kc19mbTZ6YmVfcmVjb21tZW5kIM%2F164PyMg%3D%3D&spec_ids=16092%2C16057%2C3002&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=goods&refer_page_id=10032_1748596619582_9azf6qkzrn" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_blazer2.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/elegant-womens-solid-color-boat-neck-long-sleeve-knit-sweater-chic-acrylic-pullover-for-spring-summer-fall-g-601100144599570.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F74d01e27-f7e8-487d-8d2a-77bf595f5d4c.jpg&spec_id=3002&spec_gallery_id=107295&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTI3NzE&_oak_gallery_order=1173144720%2C1231871330%2C1077767415%2C20388592%2C871840284&_oak_mp_inf=EJLE38So1ogBGi5jYXRlZ29yeV9saXN0X2M1NGQ4NzI1NmJhOTQ2YjFhNTg2YmQ0ZGI3YzRjNGM4ILb3v8LuMg%3D%3D&spec_ids=3002%2C16080%2C2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653751120_7vnk917d1a" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_sweater.webp"></a>
+            <!---  <div class="pictureBox-content">
+                    </div> --->
+            <a href="https://www.temu.com/se/t-shirt-med-tv%C3%A5tonat-fladdermusarm-f%C3%B6r-kvinnor-svart-och-beige-v-ringning-med-knappdetalj--%C3%A4rm-avslappnad-sommertop-avslappnad-sommertop-v-ringning-casualwear-polyestertyg-g-601100093047606.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F4f7c90b4-cd4c-4aff-8b01-6151f7610fed.jpg&spec_id=21867570&spec_gallery_id=59064&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NzY2Ng&_oak_gallery_order=1851133137%2C1351416481%2C647922415%2C598484213%2C2096914353&_oak_name_id=8138667280404701893&_oak_mp_inf=ELaGlayo1ogBGhZnb29kc195Y3Jxc3FfcmVjb21tZW5kIIrymYPyMg%3D%3D&spec_ids=21867570&refer_page_el_sn=200444&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748595041649_s6tnxta279" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shirt2.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style --------------->
+<!------------------ Shopping Hover Effect Style  --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/1st-women-s-sexiga-halter-hals-bikini-set-fast-f%C3%A4rg-h%C3%B6g-stretch-polyester-v%C3%A4v-sn%C3%B6rning-detalj-mode-badkl%C3%A4der-g-601099758389938.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fd5bea739-265c-4aa2-b807-280c1fd93fdf.jpg&spec_id=2001&spec_gallery_id=21017&refer_page_sn=10009&refer_source=0&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=OTQ1OA&_oak_gallery_order=1740996109%2C488143214%2C1261115036%2C534953673%2C897321472&_oak_name_id=2172722170638248037&_oak_mp_inf=ELKVy4yn1ogBGiAyODcxMDMzOGM4YzE0ODc2YjhlYjE0YzA1NmFhZDFmMyDaxZnG7jI%3D&spec_ids=2001&search_key=bikini%20set%20kvinna&refer_page_el_sn=200049&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=search_result&refer_page_id=10009_1747661828648_9bt72dfdoo" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_bikini3.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/womens--wide-leg-pants-with-elastic-waist--casual-trousers-machine-washable-breathable-for-casual-attire-g-601100299785172.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fca38fe2f-0398-4c0c-8dec-a46aeade5c81.jpg&spec_id=3002&spec_gallery_id=70637&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTMzMTc&_oak_gallery_order=536968273%2C467652012%2C1357222149&_oak_name_id=9046491922147731275&_oak_mp_inf=ENSn346p1ogBGi5jYXRlZ29yeV9saXN0XzUzYTQ5NDdkMGFhYjQ3YzNhNTZjNWQ1Y2E2YjFlNzBlIMS%2F4MLuMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747654773165_f8bilhbyhd" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_trouser.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/artikelnummer-1853--sp%C3%A4nne-363-version--dragstil-med--inre-d%C3%B6rrplack-f%C3%A4rgmatchande-l%C3%A5ng%C3%A4rmad-skjorta-g-601099711757804.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Ff3c3b0d7-b189-4ba6-a986-dae9a01c469a.jpg&spec_id=3002&spec_gallery_id=13918&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTE0MTQ&_oak_gallery_order=1968243711%2C493541699%2C494241785%2C1125811690%2C1091286435&_oak_name_id=4197032947831932797&_oak_mp_inf=EOz7rPam1ogBGi5jYXRlZ29yeV9saXN0XzYyYWVlNGVkOTA5OTQ1MGJiMWYxZWZkYjAyNGQwZmIxILSTicfuMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747663867633_0aoqxdjzgl" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_skirt.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/damernas-avslappnad-f%C3%A4rgblock-v-hals-tr%C3%B6ja-halv%C3%A4rmsstickad--med-urgr%C3%B6pta-detaljer-ljusgr%C3%A5-och-kr%C3%A4mrandiga-r%C3%A4nder-alla-s%C3%A4song-mode-avslappnad-passform-f%C3%B6r-v%C3%A5r--avslappnad-kl%C3%A4dsel-f%C3%A4rgblock-design-%C3%B6mt%C3%A5liga--g-601100137944506.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Fopen%2Fd80eb6479bdb484f83cad1705ebf9da4-goods.jpeg&spec_id=5654727&spec_gallery_id=67649&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTA0NTQ&_oak_gallery_order=1352185162%2C1339325631%2C215104201%2C1008891702%2C1548438823&_oak_mp_inf=ELqrycGo1ogBGi5jYXRlZ29yeV9saXN0X2M1NGQ4NzI1NmJhOTQ2YjFhNTg2YmQ0ZGI3YzRjNGM4ILb3v8LuMg%3D%3D&spec_ids=5654727&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747653751120_7vnk917d1a" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_sweater2.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/blommigt-tryck--axelband-kl%C3%A4nning-%C3%A4rml%C3%B6s-kl%C3%A4nning-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099545222834.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F35a4f3e1-b01d-4c64-98b6-2545deeef1fa.jpg&spec_id=45202276&spec_gallery_id=1844&refer_page_sn=10013&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=ODkwOQ&_oak_gallery_order=228824387%2C1122344659%2C376806229%2C1681707185%2C700957984&_oak_name_id=6459291977048522929&_oak_mp_inf=ELK9%2BKam1ogBGi5jYXRlZ29yeV9saXN0XzAxNDYxNjM0OTEyMzQxNzNiMmRkZjIwNTUyZTc3MTZjIKig1oXyMg%3D%3D&spec_ids=45202276%2C45199450&refer_page_el_sn=200064&refer_page_name=login&refer_page_id=10013_1748600596879_dgff1dqrku&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress7.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/enf%C3%A4rgad-svart-trekant-baddr%C3%A4kt-med-halterneck-och-knytband-bak-2-delad-bikini-baddr%C3%A4kter-och-kl%C3%A4der-f%C3%B6r-kvinnor-g-601099589026970.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F475188e8-70f9-43fd-b6bd-7ac30f250d82.jpg&spec_id=2001&spec_gallery_id=6478&refer_page_sn=10009&refer_source=0&freesia_scene=2&_oak_freesia_scene=2&_oak_rec_ext_1=ODAyNQ&_oak_gallery_order=1037898757%2C1950849938%2C1979867120%2C1754452441%2C1167564651&_oak_mp_inf=EJqJ6rum1ogBGiA4ZTY4NDcyMGI4MWI0NDIxYjZiMjdkNDMwMDg5OWNiYiDPrIDD7jI%3D&spec_ids=2001%2C3002%2C15075&search_key=bikini%20set%20kvinna&refer_page_el_sn=200049&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=search_result&refer_page_id=10009_1747655334401_oj7nhgjy3l" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_bikini.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  --------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/elegant-svart-midi-kjol-med-asymmetrisk-halsringning--fit-enf%C3%A4rgad-v-hals-och-l%C3%A5nga-%C3%A4rmar-f%C3%B6r-kvinnor--f%C3%B6r-arbete--avslappnad-kl%C3%A4dsel-stilfull-kontorskl%C3%A4dsel-v-halskl%C3%A4der-polyestertyg-g-601100297923265.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F91a2778a-d9b1-4394-a561-160c42b831e7.jpg&spec_id=3002&spec_gallery_id=92341&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTUyMDI&_oak_gallery_order=303961063%2C500508641%2C1441292261%2C1907616617%2C1181326096&_oak_mp_inf=EMHV7Y2p1ogBGi5jYXRlZ29yeV9saXN0X2RiMzBhOTY4MGRkYzRhODlhZjI5Y2NhY2ZiZmQyNDlmIK%2Fu68LuMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747654999466_ru1qj4r3qw" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress3.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/stilfull-herrblazer-i-kunglig-bl%C3%A5-polyester-med-slagkrage-sidofickor--f%C3%B6r-avslappnade-utflykter-br%C3%B6llop-och-aff%C3%A4rsevenemang-g-601099946840908.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F7005677b-59b7-453c-8e87-337efb4be1f0.jpg&spec_id=15061&spec_gallery_id=53537&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=Mzc5Njg&_oak_gallery_order=2048239149%2C1820834622%2C795234724%2C652166592%2C592293907&_oak_name_id=1100244198933489258&_oak_mp_inf=EMymuean1ogBGi5jYXRlZ29yeV9saXN0XzYyN2NlMzk4YjczZDQwOTQ4ODU0ZmFjMTU5NDFlY2U4INSCzsbuMg%3D%3D&spec_ids=15061%2C16092%2C16080%2C16091%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1747662898688_m3w28roym6" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_blazer.webp"></a>
+            <!---<div class="pictureBox-content">
+                 </div>--->
+            <a href="https://www.temu.com/se/elegant-long-sleeve-midi-dress-for-women-solid-color-black-ruched--waist-with-tie-detail-round-neck-machine-washable--bodycon-style--nontransparent-fabric-g-601100145083179.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F7bf72949-7e13-435a-a2bd-60281198bbb3.jpg&spec_id=3002&spec_gallery_id=75656&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTU5Mzg&_oak_mp_inf=EKuG%2FcSo1ogBGi5jYXRlZ29yeV9saXN0XzJhY2IzNWViODRmMjRmZGZhYTdhMWRmOWEyZmY0Zjc0IPDT3ITyMg%3D%3D&spec_ids=3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1748598468440_07l6gqlq30" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress5.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/solid-satin-contrast-pyjamas-set-sexig-v-hals-ryggl%C3%B6s-cami-top-elastiska-shorts-dam-nattkl%C3%A4der-g-601099555477841.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fcb53fe42-5c02-434a-93e9-b41568d24bde.jpg&spec_id=15067&spec_gallery_id=2077&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NzUzOQ&_oak_gallery_order=2145725269%2C22539367%2C998261637%2C1765124412%2C1314372300&_oak_name_id=4231281161737574913&_oak_mp_inf=ENGy6qum1ogBGhZnb29kc19venhmbWJfcmVjb21tZW5kII%2F%2B9aj1Mg%3D%3D&spec_ids=15067%2C16084%2C16057%2C2%2C15092%2C15082&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=goods&refer_page_id=10032_1749479682722_ckvikdetaq" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_nightgown.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/-herr--skjorta-med--%C3%A4rm-i-svart-enf%C3%A4rgad--randig-textur-klassisk-spetskrage-maskintv%C3%A4ttbar-kemtv%C3%A4ttbar-normal-passform-f%C3%B6r--och-formell-kl%C3%A4dning-strandkl%C3%A4dsel-stilfull-knappskjorta--tygtextur-g-601100367215162.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F058e104c-941d-485e-9a77-f395fe638531.jpg&spec_id=3002&spec_gallery_id=87557&refer_page_sn=10032&refer_source=10016&freesia_scene=25&_oak_freesia_scene=25&_oak_rec_ext_1=OTA4OQ&_oak_gallery_order=398986079%2C1009205927%2C2019923417%2C1376611023%2C1962858924&_oak_mp_inf=ELr08q6p1ogBGh1nb29kc180djA2OGpfc29sZF9vdXRfc2ltaWxhciCeooqG8jI%3D&spec_ids=3002%2C2001%2C16068&refer_page_el_sn=200970&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=goods&refer_page_id=10032_1748601311081_vdxzmawmv2" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_skirt2.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/axelbandsl%C3%B6s-kjol-med-%C3%B6verlappande-tryck-och--kl%C3%A4nning-f%C3%B6r-familjesammankomster-och-f%C3%B6delsedagsfester-elegant-och-trendig-kl%C3%A4nning-l%C3%A5ng-kvinnokl%C3%A4nning-fest-och-cocktailkl%C3%A4nning-ny-stil-kl%C3%A4nning-kvinnors-aftonkl%C3%A4nning-v%C3%A4rdens-framtr%C3%A4dandekl%C3%A4nning-brudt%C3%A4rnekjol-bal-aftonkl%C3%A4nning-konsertframtr%C3%A4dandekl%C3%A4nning-utdelningsceremoni-kl%C3%A4nning-modebutikskl%C3%A4nning-g-601100105787282.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F2f391f56-494b-4dca-ac14-dbe8171090ad.jpg&spec_id=3002&spec_gallery_id=56667&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=NDU0ODY&_oak_gallery_order=534798028%2C1246833106%2C2085894055%2C1794027233%2C1324083529&_oak_mp_inf=EJLPnrKo1ogBGhZnb29kc185aHFicTRfcmVjb21tZW5kILD4w4XyMg%3D%3D&spec_ids=3002&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=goods&refer_page_id=10032_1748600158871_85qpdjoz5j" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress6.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/herrsommar-casual-sports-shorts-med-fickor-100-polyester-enf%C3%A4rgad--front-i-v%C3%A4vd--stretchig-tyg-regular-fit-g-601099620360914.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F924b6eef-bbf4-4f98-813d-530e26aa2a54.jpg&spec_id=15067&spec_gallery_id=6295&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTA0MTE&_oak_gallery_order=481315093%2C1626199221%2C465975475%2C1945742805%2C1442758967&_oak_name_id=3056395405730017192&_oak_mp_inf=ENLF4sqm1ogBGi5jYXRlZ29yeV9saXN0X2Y5ZTgxMzc4ZGUyMTRhNDBhMGYzNjdiMjRiZTc3NzE0IKzqgYXyMg%3D%3D&spec_ids=15067%2C3002%2C15071&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=z3rd9h2rx2&refer_page_name=category&refer_page_id=10012_1748599077572_0axzg6b33s" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_short.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/spetsig-kjol-med-smockad-midja-avslappnad-enf%C3%A4rgad-a-linjeformad-kjol-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099580025662.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F9b82270c-d099-44ac-9852-ac07d6919f66.jpg&spec_id=16068&spec_gallery_id=4305&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MzIxNjc&_oak_gallery_order=2005950341%2C2084238967%2C383141576%2C2103043986%2C1332875905&_oak_mp_inf=EL7WxLem1ogBGhZnb29kc182amZraXZfcmVjb21tZW5kILDewZHyMg%3D%3D&spec_ids=16068&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748625079170_tvd8pywfba" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_kjol.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/spetsad-skarvning-h%C3%B6gt-midja-capri-leggings-casual-skinny-stretchiga-tights-leggings-f%C3%B6r--anv%C3%A4ndning-damkl%C3%A4der-g-601099670676569.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Ffbb868f9-f478-4709-b1b7-c1db89c81b7e.jpg&spec_id=2001&spec_gallery_id=9598&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=NjY0Mw&_oak_gallery_order=1197702084%2C329530713%2C1613903171%2C239011716%2C1693444621&_oak_name_id=2539074126587614530&_oak_mp_inf=ENnI4eKm1ogBGi5jYXRlZ29yeV9saXN0XzY1OGY4NGVhNzhjMTRlNTU4MGU2MDAwYjI0MDE4NzFhII%2Flraf1Mg%3D%3D&spec_ids=2001%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=category&refer_page_id=10012_1749476405375_rjg9qljhne" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_stretch_trouser.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/sk%C3%B6rt-med-asymmetriskt-f%C3%A5ll-och-tofsar-elegant-h%C3%B6gmidjat--bakre-sk%C3%B6rt-damkl%C3%A4der-g-601099550011074.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fe2c90680-e64a-488c-9eaa-84e8a975d1d2.jpg&spec_id=16068&spec_gallery_id=3702&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=MTA5NTA&_oak_gallery_order=597135174%2C763210378%2C305930767%2C819665238%2C1099072047&_oak_mp_inf=EMLdnKmm1ogBGhZnb29kc18yZmllMWRfcmVjb21tZW5kIL2R%2FJHyMg%3D%3D&spec_ids=16068%2C16065%2C3002&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748625765373_4esroueds8" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shorts2.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/retro-trenchcoat-f%C3%B6r-m%C3%A4n-halvformell--enkelkn%C3%A4ppt-%C3%B6verrock-f%C3%B6r-h%C3%B6st-och-vinter-g-601099521219845.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2FFancyalgo%2FVirtualModelMatting%2Fd574cf19be89a1b7b27539923017946c.jpg&spec_id=16078&spec_gallery_id=938&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=Mjk1MTI&_oak_gallery_order=290306869%2C1224138281%2C286185656%2C128568686%2C1018392331&_oak_name_id=5489691578074085590&_oak_mp_inf=EIW6v5um1ogBGi5jYXRlZ29yeV9saXN0X2ZhODZhYjg4YTE5NDRiZDVhNjc4ZmQyNGExMmE1NzE4IK6xh63yMg%3D%3D&spec_ids=16078%2C16091%2C15070%2C16093%2C15100%2C15071%2C3002&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=4i1phaajp0&refer_page_name=category&refer_page_id=10012_1748682618308_o70xt19384" target="_blank"><img src="~/images/Shopping/Temu/men/Temu_m_rock.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/guipure--v-ringad-delad-t-shirt-vintage-kort%C3%A4rmad-t-shirt-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099565978238.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fe87ae10d-fb11-45fc-8511-5686c695c706.jpg&spec_id=3002&spec_gallery_id=2837&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=ODQzNw&_oak_gallery_order=1030976946%2C1201556478%2C717838310%2C1590524703%2C820787669&_oak_mp_inf=EP6k67Cm1ogBGhZnb29kc19qMGM1cGxfcmVjb21tZW5kILCJyq3yMg%3D%3D&spec_ids=3002%2C16080&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=ocaqd38ye6&refer_page_name=goods&refer_page_id=10032_1748683957782_kcoy9l3gdw" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_Tshirt.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ Shopping Hover Effect Style  --------------->
+<!------------------ Shopping Hover Effect Style  ------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="pictureBox">
+            <a href="https://www.temu.com/se/colorful-button-front-simple-shirt-versatile-long-sleeve-shirt-for--womens-clothing-g-601099534514704.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2Fc2380a1f-41f5-4053-b90d-9a0a0359c8f3.jpg&spec_id=16075&spec_gallery_id=3135&refer_page_sn=10032&refer_source=10016&freesia_scene=11&_oak_freesia_scene=11&_oak_rec_ext_1=OTc0MA&_oak_gallery_order=1084105582%2C1595387422%2C554860727%2C1786206704%2C236036147&_oak_name_id=4078142056042298270&_oak_mp_inf=EJD06qGm1ogBGhZnb29kc183dmduZWVfcmVjb21tZW5kIIyi8af1Mg%3D%3D&spec_ids=16075%2C16067%2C16100%2C16086%2C16080%2C2%2C15084%2C3002%2C2001&refer_page_el_sn=200444&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=goods&refer_page_id=10032_1749477508757_xdduz6is9f" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_shirt3.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/guipure--spaghettiband-romper-elegant-%C3%A4rml%C3%B6s--stil-romper-jumpsuit-f%C3%B6r-v%C3%A5r-och--damkl%C3%A4der-g-601099607238122.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F24053bc4-0580-4edc-a9a3-d59a28028c59.jpg&spec_id=16053&spec_gallery_id=8640&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MjIzMTU&_oak_gallery_order=472339137%2C645521376%2C1127783440%2C516984213%2C839376054&_oak_name_id=8229548694101360429&_oak_mp_inf=EOrLwcSm1ogBGi5jYXRlZ29yeV9saXN0X2MwMmM0ODZhZTY3ZjQzMWFiMzMyNjc1ZTlhMDNiN2Y4IPjE1qf1Mg%3D%3D&spec_ids=16053%2C16068%2C3002%2C16060%2C16084%2C16093&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=category&refer_page_id=10012_1749477072988_877uzj86qm" target="_blank"><img src="~/images/Shopping/Temu/Temu_w_dress10.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+            <a href="https://www.temu.com/se/mens-casual-cotton-linen-drawstring-pants-lightweight-loose-fit-straight-leg-for-summer-fall-versatile-solid-color-g-601099668498583.html?top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F20ff4cbb-baab-4ad1-abb8-f34f88752213.jpg&spec_id=15067&spec_gallery_id=9487&refer_page_sn=10012&refer_source=0&freesia_scene=3&_oak_freesia_scene=3&_oak_rec_ext_1=MTI0NTM&_oak_gallery_order=716058210%2C844689512%2C1695120630%2C1844439980%2C1736403050&_oak_name_id=505359992421620033&_oak_mp_inf=EJfR3OGm1ogBGi5jYXRlZ29yeV9saXN0XzFkYzA0ZTQ5ZWQ0ODQxZjk4NjI2ZDU5ZGYyZThiYjEzIN%2Bvgaj1Mg%3D%3D&spec_ids=15067%2C3002%2C16078%2C16085%2C2001&refer_page_el_sn=200064&_x_enter_scene_type=cate_tab&_x_sessn_id=jbx4iwmp1k&refer_page_name=category&refer_page_id=10012_1749477773940_34szh55ad4" target="_blank"><img src="~/images/Shopping/Temu/Men/Temu_m_trouser.webp"></a>
+            <!---<div class="pictureBox-content">
+                </div>--->
+        </div>
+    </div>
+</div>
+<!------------------ End shopping Hover Effect Style  --------------->
+
+<!---------------------------- Travel ------------------------------->
+<div class="container-fluid">
+    <h1 class="text-center">Travel somewhere?</h1>
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.cheapoair.com/" target="_blank"><img src="~/images/travel/NewYorkManhattan.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">CheapOair</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.tripadvisor.com/" target="_blank"><img src="~/images/travel/MoulinRouge.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Tripadvisor</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.kayak.com" target="_blank"><img src="~/images/travel/LosAngelesHollywood.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Kayak</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------------------------- Travel ------------------------------->
+<!---------------------------- Travel ------------------------------->
+<div class="container-fluid">
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.expedia.com/" target="_blank"><img src="~/images/travel/LondonBigBen.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Expedia</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.booking.com/flights" target="_blank"><img src="~/images/travel/SanFransisco.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Booking.com</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.momondo.com/flight/" target="_blank"><img src="~/images/travel/Rom.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Momondo</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!----------------------- End Travel ----------------------->
+
+<!---------------------- Food delivery ------------------------->
+<div class="container-fluid">
+    <h1 class="text-center">Hungry?</h1>
+    <div class="row rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.ubereats.com/" target="_blank"><img src="~/images/food/McDonldsBigMac.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Uber Eats Delivery</h2>
+                </div>
+            </div>
+        </div>
+        <div id="box" class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.trycaviar.com/" target="_blank"><img src="~/images/food/CaviarFood.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Caviar</h2>
+                </div>
+            </div>
+        </div>
+        <div id="box" class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://postmates.com/" target="_blank"><img src="~/images/food/GoldBellyFood.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Postmates</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-------------------------- Food delivery -------------------------->
+<!-------------------------- Food delivery -------------------------->
+<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.doordash.com/restaurants-near-me/" target="_blank"><img src="~/images/food/FoodPanda.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">Doordash</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.ezcater.com/" target="_blank"><img src="~/images/food/Zomato.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">ezCater</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.bistromd.com/collections/lunch-signature" target="_blank"><img src="~/images/food/HomeBistro.jpg"></a>
+                <div class="containerImg-content">
+                    <h2 class="title">BistroMD</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------------------------- End Food delivery -------------------->
+
+<!----------------------- Job Sites  ----------------------->
+<div class="container-fluid">
+    <h1 class="text-center">Looking for a job?</h1>
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.linkedin.com/jobs" target="_blank"><img src="~/images/Jobs/LinkedInJobs.jpg"></a>
+                <!----<div class="containerImg-content">
+                    <h2 class="title">LinkedIn</h2>
+                    <span class="post">Now</span>
+                </div> ---->
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.indeed.com/" target="_blank"><img src="~/images/Jobs/IndeedJobs.jpg"></a>
+                <!----<div class="containerImg-content">
+                    <h2 class="title">Indeed</h2>
+                    <span class="post">Book now</span>
+                </div> ---->
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="containerImg">
+                <a href="https://www.monster.com/" target="_blank"><img src="~/images/Jobs/MonsterJobs.jpg"></a>
+                <!----<div class="containerImg-content">
+                    <h2 class="title">Monster</h2>
+                    <span class="post">Now</span>
+                </div> ---->
+            </div>
+        </div>
+    </div>
+</div>
+<!----------------------- End Job Sites  ------------------->
+@section Scripts {
+    <script src="~/js/jquery.editWorld.imagemapsterNYTest6.js" type="text/javascript"></script>
+    <script src="~/js/JavaScriptImageMapster2Test.js" type="text/javascript"></script>
+    <script src="~/js/AngularWorldNews/usaNews.js"></script>
+}
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-56R3HPGS"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!----<div class="container-fluid">
+    <div class="row rowShop">
+        <div class="col-md-4 col-sm-6 rowShopResp">
+            <div class="box6">
+                <a href="https://www.hm.se/" target="_blank"> <img src="~/images/H&MNyheter1.PNG"></a>
+                <div class="box-content">
+                    <h3 class="title">Dam</h3>
+                    <span class="post">Paper bag-kjol</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6 rowShopResp">
+            <div class="box6">
+                <a href="https://www2.hm.com/sv_se/herr.html" target="_blank"> <img src="~/images/H&MNyheter2.PNG" alt=""></a>
+                <div class="box-content">
+                    <h3 class="title">Herr</h3>
+                    <span class="post">Jackor & rockar för herr</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6 rowShopResp">
+            <div class="box6">
+                <a href="https://www2.hm.com/sv_se/productpage.0840947003.html" target="_blank"><img src="~/images/H&MNyheter1.PNG" alt=""></a>
+                <div class="box-content">
+                    <h3 class="title">Dam</h3>
+                    <span class="post">Skjortor och blusar</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  ----->
+<!---  Artificiell intelligens     -->
+<!------<div class="container-fluid">
+    <h1 class="text-center">Artificiell intelligens</h1>
+    <div class="row featurette rowShop">
+        <div class="col-md-4 col-sm-6">
+            <div class="pictureBox">
+                <a href="https://www.youtube.com/watch?v=UwsrzCVZAb8" target="_blank"><img class="featurette-image img-responsive" data-src="holder.js/200x200/auto" alt="Generic placeholder image" src="~/images/science/SophiaRobot.jpg"></a>
+                <div class="pictureBox-content">
+                    <h2 class="title">Weekend in New York</h2>
+                    <span class="post">Book now</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="pictureBox">
+                <a href="https://www.youtube.com/watch?v=UwsrzCVZAb8" target="_blank"><img class="featurette-image img-responsive" data-src="holder.js/200x200/auto" alt="Generic placeholder image" src="~/images/science/AIMovieYoutube1024.jpg"></a>
+                <div class="pictureBox-content">
+                    <h2 class="title">Weekend in New York</h2>
+                    <span class="post">Book now</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+            <div class="pictureBox">
+                <a href="https://www.youtube.com/watch?v=UwsrzCVZAb8" target="_blank"><img class="featurette-image img-responsive" data-src="holder.js/200x200/auto" alt="Generic placeholder image" src="~/images/science/AIMovieYoutube2_1024.jpg"></a>
+                <div class="pictureBox-content">
+                    <h2 class="title">Weekend in New York</h2>
+                    <span class="post">Book now</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>---->
+<!---  End Artificiell intelligens     -->
+
+<!---<div class="container-fluid">
+    <div class="clearfix">
+        <div class="img-container">
+            <img src="~/images/food/GoldBelly2.png" alt="Italy" style="width:100%">
+        </div>
+        <div class="img-container">
+            <img src="~/images/food/GoldBelly2.png" alt="Forest" style="width:100%">
+        </div>
+        <div class="img-container">
+            <img src="~/images/food/UberEats.jpeg" alt="Mountains" style="width:100%">
+        </div>
+    </div>
+</div>
+
+<div class="footercon">
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-header">
+                <p style="margin-left:15px">&copy; 2022 - Google4news</p>
+                <a href=""><p class="footfont" title="Google4news"></p></a>
+            </div>
+            <div class="footer-col" style="color:#fff;">
+
+                <a href="">
+
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div>
+    <hr style="height:1.2px;background-color: black">
+    <footer>
+        <p style="margin-left:15px">&copy; 2022 - Google4news</p>
+    </footer>
+</div>--->
+
